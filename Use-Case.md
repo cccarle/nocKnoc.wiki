@@ -17,9 +17,11 @@ Besökare
 ### Alternativt Scenarios
 1a Ingen internetanslutning/API-problem
 * Systemet presenterar ett telefonnummer till växeln.
+
 2a Personen väljer ett felaktigt alternativ.
 * Personen klickar på tillbaka knappen
 * Fortsätt från main scenario steg 2 . 
+
 5a Användaren vet inte namnet på personen den ska besöka
 * Användaren väljer "Jag vet inte vem jag söker"
 * Systemet berättar att en person är kontaktad.
