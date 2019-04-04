@@ -1,1 +1,1 @@
-![Risklista.pdf](https://github.com/cccarle/nocKnoc/blob/master/resources/Risklista%20(1).pdf)
+![Risklista1](https://github.com/cccarle/nocKnoc/blob/master/resources/Risklista%20(1)-page-001.jpg)
