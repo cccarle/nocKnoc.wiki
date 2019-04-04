@@ -16,6 +16,7 @@ Tekniker
 
 Verktyg
 Detta är verktygen vi kommer att använda oss utav under testningen
+
 | Verktyg       	| Version 	| Syfte                      	|
 |---------------	|---------	|----------------------------	|
 | Postman       	|         	| Http förfrågnings verktyg. 	|
