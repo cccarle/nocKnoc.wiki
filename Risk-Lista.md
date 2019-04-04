@@ -1,1 +1,1 @@
-risk litsa
+![Risklista](https://github.com/cccarle/nocKnoc/blob/master/resources/Risklista%20(1).pdf)
