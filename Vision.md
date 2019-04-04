@@ -1,0 +1,14 @@
+Visionen med detta projekt är att vi ska leverera en lösning som underlättar för besökare och Meridiums anställda när besökare kommer till byggnaden. 
+Systemet skall ersätta den befintliga lappen på dörren, med ett enklare och smidigare system.
+Besökaren
+Det ska bli enkelt för besökaren att ta kontakt med rätt person innanför dörrarna. Besökaren ska veta hur den ska ta kontakt med företaget även om den inte har ett namn på en person.
+Systemet kommer för besökaren att presenteras via en tablet (surfplatta) och presentera en enkel guide till rätt person för besökaren för att sedan kontakta denna person via Slack. Besökaren ska inte bli stående utanför om personen den söker inte är tillgänglig. Besökaren ska behöva göra max tre klick på skärmen för att göra det enklare än hur det är i nuläget. Besökaren ska även få bekräftelse på att en person är påväg för att öppna dörren. 
+
+## Personalen
+Vår vision är att denna lösning kommer att underlätta för de anställda då rätt person kommer att få notifiering när denne får besök. Detta kommer bidra till enkelhet för personal och besökare då den rätta kontakten sker redan vid ytterdörren. Personalen kommer bara behöva bli informerade av besök om besöket berör dem eller en närstående kollega. 
+
+## Teknik
+Hårdvaran kommer att vara en tablet som klarar utomhusbruk.
+Systemet ska kunna kommunicera mellan besökare och personal genom att presentera ett grafiskt UI som följer Meridiums grafiska profil för kunden genom surfplattan och prata med personalen genom slack. 
+Besökaren ska enkelt kunna välja språk på applikationen (svenska/engelska).
+
