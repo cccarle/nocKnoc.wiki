@@ -47,9 +47,11 @@ Affärspartner
 ### Alternativt Scenarios
 1a Ingen internetanslutning/API-problem
 * Systemet presenterar ett telefonnummer till växeln.
+
 3a Personen väljer ett felaktigt alternativ.
 * Personen klickar på tillbaka knappen
 * Fortsätt från main scenario steg 2. 
+
 7a Användaren vet inte namnet på personer den söker
 * Användaren väljer att den inte vet vem den söker
 * Systemet presenterar ett meddelande om att någon är på väg
@@ -73,9 +75,11 @@ Anställd
 ### Alternativt Scenarios
 1a. Ingen internetanslutning/API-problem
 * Systemet presenterar ett telefonnummer till växeln
+
 3a. Personen väljer ett felaktigt alternativ.
 * Personen klickar på tillbaka knappen
 * Fortsätt från main scenario steg 2. 
+
 5a. Den anställda jobbar inte i ett team.
 * Användaren väljer “övrigt”*.
 * Systemet presenterar ett meddelande om att någon är på väg
@@ -95,9 +99,10 @@ Försäljare
 * Systemet frågar “Vilket företag kommer du ifrån?
 * Användaren skriver in vilket företag den kommer ifrån
 * Systemet presenterar ett meddelande om att personen är kontaktad
-* Alternativt Scenarios
+### Alternativt Scenarios
 1a. Ingen internetanslutning/API-problem
 * Systemet presenterar ett telefonnummer till växeln
+
 3a. Personen väljer ett felaktigt alternativ.
 * Personen klickar på tillbaka knappen
 * Fortsätt från main scenario steg 2. 
