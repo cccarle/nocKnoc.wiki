@@ -15,12 +15,12 @@ Besökare
 * Användaren väljer en person.
 * Systemet presenterar ett meddelande om att personen är kontaktad
 ### Alternativt Scenarios
-1.  Ingen internetanslutning/API-problem
+1a.  Ingen internetanslutning/API-problem
   * Systemet presenterar ett telefonnummer till växeln.
-2. Personen väljer ett felaktigt alternativ.
+2a. Personen väljer ett felaktigt alternativ.
 *  Personen klickar på tillbaka knappen
 * Fortsätt från main scenario steg 2. 
-5. Användaren vet inte namnet på personen den ska besöka
+5a. Användaren vet inte namnet på personen den ska besöka
 * Användaren väljer "Jag vet inte vem jag söker"
 * Systemet berättar att en person är kontaktad.
 
@@ -43,12 +43,12 @@ Affärspartner
 * Användaren väljer en person
 * Systemet presenterar ett meddelande om att personen är kontaktad
 ### Alternativt Scenarios
-1. Ingen internetanslutning/API-problem
+1a. Ingen internetanslutning/API-problem
 * Systemet presenterar ett telefonnummer till växeln.
-3. Personen väljer ett felaktigt alternativ.
+3a. Personen väljer ett felaktigt alternativ.
 * Personen klickar på tillbaka knappen
 * Fortsätt från main scenario steg 2. 
-7. Användaren vet inte namnet på personer den söker
+7a. Användaren vet inte namnet på personer den söker
 * Användaren väljer att den inte vet vem den söker
 * Systemet presenterar ett meddelande om att någon är på väg
 	
@@ -69,12 +69,12 @@ Anställd
 * Användaren väljer vilket team den jobbar i
 * Systemet presenterar ett meddelande om att personen är kontaktad
 ### Alternativt Scenarios
-1. Ingen internetanslutning/API-problem
+1a. Ingen internetanslutning/API-problem
 * Systemet presenterar ett telefonnummer till växeln
-3. Personen väljer ett felaktigt alternativ.
+3a. Personen väljer ett felaktigt alternativ.
 * Personen klickar på tillbaka knappen
 * Fortsätt från main scenario steg 2. 
-5. Den anställda jobbar inte i ett team.
+5a. Den anställda jobbar inte i ett team.
 * Användaren väljer “övrigt”*.
 * Systemet presenterar ett meddelande om att någon är på väg
 
@@ -94,9 +94,9 @@ Försäljare
 * Användaren skriver in vilket företag den kommer ifrån
 * Systemet presenterar ett meddelande om att personen är kontaktad
 * Alternativt Scenarios
-1. Ingen internetanslutning/API-problem
+1a. Ingen internetanslutning/API-problem
 * Systemet presenterar ett telefonnummer till växeln
-3. Personen väljer ett felaktigt alternativ.
+3a. Personen väljer ett felaktigt alternativ.
 * Personen klickar på tillbaka knappen
 * Fortsätt från main scenario steg 2. 
 
