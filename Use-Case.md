@@ -15,10 +15,10 @@ Besökare
 * Användaren väljer en person.
 * Systemet presenterar ett meddelande om att personen är kontaktad
 ### Alternativt Scenarios
-1a  Ingen internetanslutning/API-problem
-  * Systemet presenterar ett telefonnummer till växeln.
+1a Ingen internetanslutning/API-problem
+* Systemet presenterar ett telefonnummer till växeln.
 2a Personen väljer ett felaktigt alternativ.
-*  Personen klickar på tillbaka knappen
+* Personen klickar på tillbaka knappen
 * Fortsätt från main scenario steg 2 . 
 5a Användaren vet inte namnet på personen den ska besöka
 * Användaren väljer "Jag vet inte vem jag söker"
