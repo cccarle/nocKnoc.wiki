@@ -1,5 +1,3 @@
-# Projektplan
-
 ## Projektnamn (working title)
 ### nocKnoc
 
