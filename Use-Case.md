@@ -43,12 +43,12 @@ Affärspartner
 * Användaren väljer en person
 * Systemet presenterar ett meddelande om att personen är kontaktad
 ### Alternativt Scenarios
-1a. Ingen internetanslutning/API-problem
+1a Ingen internetanslutning/API-problem
 * Systemet presenterar ett telefonnummer till växeln.
-3a. Personen väljer ett felaktigt alternativ.
+3a Personen väljer ett felaktigt alternativ.
 * Personen klickar på tillbaka knappen
 * Fortsätt från main scenario steg 2. 
-7a. Användaren vet inte namnet på personer den söker
+7a Användaren vet inte namnet på personer den söker
 * Användaren väljer att den inte vet vem den söker
 * Systemet presenterar ett meddelande om att någon är på väg
 	
