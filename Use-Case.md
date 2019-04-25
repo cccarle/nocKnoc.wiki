@@ -260,3 +260,6 @@ Besökare
 *   8a Ingen av alla anställd svarar i tid	
 
         1 Systemet presenterar ett telefonnummer till växeln
+
+
+
