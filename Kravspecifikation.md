@@ -1,7 +1,7 @@
 # Kravspecifikation
 
 ## FUNCTIONALITY 
-F1.	 Hårdvaran skall ha tillgång till ström.
+ * F1.	 Hårdvaran skall ha tillgång till ström.
 F2. 	Applikationen ska notifiera anställda via slack.
 F3.	Får inte besökaren ett svar inom en viss tidsram så kommer notifikationer till en större grupp.
 F4.	Alla mottagare som blir notifierade ska kunna få valet att acceptera eller neka förfrågan.
