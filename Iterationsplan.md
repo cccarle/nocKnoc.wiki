@@ -96,3 +96,28 @@
 |  Boka handledarmöte |  |  |  |  |  |  |  |
 |   |  |  | Avslutad |  | 4/15 |  | Vi hoppar över handledarmöte nästa vecka |
 
+## Iteration 4
+
+|  **Iteration 4 (Elaboration)** | **Tid** | **Ansvarig** | **Status** | **Påbörjat datum** | **Avslutat Datum** |  | **Information** |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  Handledarnöte |  |  |  |  |  |  | Visa projekt och att vi klarat Inception (möte inställt) |
+|  Implementation Front End |  |  |  |  |  |  | Hur skall kvalitetskrav uppfyllas? |
+|  Implementation Back End |  |  |  |  |  |  |  |
+|  Påbörja Product backlog | 2h | DS, KE |  |  |  |  |  |
+|  Påbörja dokumentation kring mjukvaruarkitekur/systemdesign | 2h | DS, KE |  |  |  |  | draw.io (GCP) diagram med kompletterande text |
+|  Kontinuerligt arbete med projektplan |  | KE, DS |  |  |  |  |  |
+|  Kontinuerligt arbete med risklista |  | KE, DS |  |  |  |  |  |
+|  Kontinuerligt arbete med tidsrapporter |  | Samtliga |  |  |  |  |  |
+|  Kontinuerligt arbete med kravspec |  | KE, DS |  |  |  |  |  |
+|  Skriva manuella tester för backend | 1h | DS, KE | Påbörjad |  |  |  |  |
+|  Kontinuerligt arbete med testspec | 1h | DS, KE | Påbörjad |  |  |  |  |
+|  Kör systemtest |  |  |  |  |  |  |  |
+|  Skapa testrapport av systemtest |  |  |  |  |  |  |  |
+|  Leverans till kund |  |  |  |  |  |  |  |
+|  Boka handledarmöte |  |  |  |  |  |  |  |
+|  Implementera feedback från referentgrupp | 8h | JC | Påbörjad |  |  |  |  |
+|  Skapa Adminsida |  |  |  |  |  |  |  |
+|  Uppdatera Github Wiki |  |  |  |  |  |  |  |
+|   |   |  |  |  |  |  |  |
+|   |  |  |  |  |  |  |  |
+|  Skicka material till kursledning för Inception |  |  |  |  |  |  | Deadline 12:00 Fredag |
