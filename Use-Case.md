@@ -247,19 +247,12 @@ Besökare
 
 
 *   1a Ingen internetanslutning/API-problem
-
-    1 Systemet presenterar ett telefonnummer till växeln
-
+1. Systemet presenterar ett telefonnummer till växeln
 *   3a Personen väljer ett felaktigt alternativ.
-
-        1 Personen klickar på tillbaka knappen
-
-
-        2 Fortsätt från main scenario steg 2. 
-
+1. Personen klickar på tillbaka knappen
+2. Fortsätt från main scenario steg 2. 
 *   8a Ingen av alla anställd svarar i tid	
-
-        1 Systemet presenterar ett telefonnummer till växeln
+1. Systemet presenterar ett telefonnummer till växeln
 
 
 
