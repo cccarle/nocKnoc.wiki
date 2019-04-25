@@ -1,6 +1,3 @@
-# Teststrategi
-
-
 ### Intressenter
 
 
