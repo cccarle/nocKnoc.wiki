@@ -83,6 +83,7 @@
 
 # Klient
 
+### Funktionalitet 
 1. Implementera "Bloc" arkitektur 
 2. Skapa streams för HTTP anrop
 3. Få streams informationen till presentationslagret
@@ -98,6 +99,11 @@
 13. Notifiera server vid lågt batteri
 14. Vid offline visa växelnummer
 15. Demo video vid viloläge
+
+Testning
+
+1. Lära oss testing i "Flutter" 
+2. implementera tester kontiuneligt medan vi kodar
 
 
 ## Avklarade
