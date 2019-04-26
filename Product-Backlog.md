@@ -88,14 +88,15 @@
 3. Få streams informationen till presentationslagret
 4. Få den sökbara listan att fungera med stream
 5. Skapa navigering i applikationen 
-6. Visa vilket steg du är på
-7. Lägga till funktionalitet för att byta språk
-8. Skapa en timer för att visa olika vyer
-9. Göra en animation för visnings kortet
-10. Bestämma hur länge kortet med växel numret ska visas
-11. Notifiera server vid lågt batteri
-12. Vid offline visa växelnummer
-13. Demo video vid viloläge
+6. Visa vilket steg du är på¨
+7. Lägga till en tillbaka-knapp
+8. Lägga till funktionalitet för att byta språk
+9. Skapa en timer för att visa olika vyer
+10. Göra en animation för visnings kortet
+11. Bestämma hur länge kortet med växel numret ska visas
+12. Notifiera server vid lågt batteri
+13. Vid offline visa växelnummer
+14. Demo video vid viloläge
 
 
 ## Avklarade
