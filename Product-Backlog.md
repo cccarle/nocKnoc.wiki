@@ -93,12 +93,13 @@
 7. Visa vilket steg du är på
 8. Lägga till en tillbaka-knapp
 9. Lägga till funktionalitet för att byta språk
-10. Skapa en timer för att visa olika vyer
-11. Göra en animation för visnings kortet
-12. Bestämma hur länge kortet med växel numret ska visas
-13. Notifiera server vid lågt batteri
-14. Vid offline visa växelnummer
-15. Demo video vid viloläge
+10. Lägga till sockets
+11. Skapa en timer för att visa olika vyer
+12. Göra en animation för visnings kortet
+13. Bestämma hur länge kortet med växel numret ska visas
+14. Notifiera server vid lågt batteri
+15. Vid offline visa växelnummer
+16. Demo video vid viloläge
 
 ### Testning
 
