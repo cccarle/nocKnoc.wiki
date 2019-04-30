@@ -4,27 +4,16 @@
 # Server/API
 
 
-
-1. Skapa routes som ger alla anställda som svar.
-
-    1.1. Hämta alla användare från Slack.
-
-
-    1.2. Sortera ut relevant data.
-
-
-    1.3. Svara med det sorterade objektet. 
-
-2. Skicka notis till rätt anställd/team när någon söker.
+1. Skicka notis till rätt anställd/team när någon söker.
 
     2.1. Skapa routes som tar emot en förfrågan om person att söka.
 
 
     2.2. Skicka meddelande till den personens team via bot.
 
-3. Hantera svar från bot via blocks.
+2. Hantera svar från bot via blocks.
 
-    3.1. Skapa route som hanterar svar från Slack.
+    ~~3.1. Skapa route som hanterar svar från Slack. KLAR~~
 
 
     3.2. Validera svar.
@@ -35,7 +24,7 @@
 
     3.4 Ta bort meddelandet vid Accept-svar
 
-4. Implementera socket.io för svar till klient.
+3. Implementera socket.io för svar till klient.
 
     4.1. Installera socket.io
 
@@ -45,33 +34,42 @@
 
     4.3. Hantera socket disconnect.
 
-5. Skicka meddelande till flera kanaler om första teamet inte kan.
+4. Skicka meddelande till flera kanaler om första teamet inte kan.
 
     5.1. Ta bort meddelande från bot.
 
 
     5.2. Skicka meddelande till alla kanaler via bot.
 
-6. Skapa en adminsida.
+5. Skapa en administrationsmöjligheter med Slack commands.
 
-    6.1. Installera HBS.
-
-
-    6.2. Visa alla Teams med checkboxar.
+    6.1. Lägg till möjlighet att välja vilka teams som ska visas i klienten.
 
 
-    6.3. Hantera sparad data i JSON-objekt.
+    6.3. Hantera sparad data i settings.json.
 
-7. Sätta upp ett JSON-objekt som databas, som sparar inställningar.
-8. Notifiera i slack när batteri är lågt
+6. Sätta upp ett JSON-objekt som databas, som sparar inställningar.
+7. Notifiera i slack när batteri är lågt
 
-    8.1. Lägg till route för ta emot infon från klient
+    ~~8.1. Lägg till route för ta emot infon från klient - KLAR~~
 
 
-    8.2. Bot notifierar i general Slack-kanal om lågt batter
+    ~~8.2. Bot notifierar i general Slack-kanal om lågt batteri - KLAR~~
+
+
+    8.3 Implementera Slash-commands för att ändra mottagarkanal och personer som ska taggas.
+
+
+    8.4 Spara ändringar i settings.json
+
+8. Implementera API-nyckel.
+
+    9.1 Skapa nyckel i .env. Hasha med crypto. 
+
+
+    9.2. Skapa middleware i alla routes som kollar klientens API-nyckel
 
 9. Skapa möjlighet för admin att skapa/ta bort API-nyckel.
-10. Implementera API-nyckel.
 
 
 ## Avklarade
@@ -79,7 +77,15 @@
 
 
 1. Skapa en bot för interaktion med Slack.
+2. Skapa route som ger alla anställda som svar.
 
+    1.1. Hämta alla användare från Slack.
+
+
+    1.2. Sortera ut relevant data.
+
+
+    1.3. Svara med det sorterade objektet.
 
 # Klient
 
