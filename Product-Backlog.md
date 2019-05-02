@@ -90,8 +90,8 @@
 # Klient
 
 ### Funktionalitet 
-1. Implementera "Bloc" arkitektur 
-2. Skapa streams för HTTP anrop
+~~1. Implementera "Bloc" arkitektur~~
+~~2. Skapa streams för HTTP anrop~~
 3. Få streams informationen till presentationslagret
 4. Få den sökbara listan att fungera med stream
 5. Skapa navigering i applikationen
