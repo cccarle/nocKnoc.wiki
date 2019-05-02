@@ -91,20 +91,35 @@
 
 ### Funktionalitet 
 ~~1. Implementera "Bloc" arkitektur~~
+
 ~~2. Skapa streams för HTTP anrop~~
+
 3. Få streams informationen till presentationslagret
+
 4. Få den sökbara listan att fungera med stream
+
 5. Skapa navigering i applikationen
+
 6. Refaktorera koden i "Vem är du" sidan och lägga till functionalitet
+
 7. Visa vilket steg du är på
+
 8. Lägga till en tillbaka-knapp
+
 9. Lägga till funktionalitet för att byta språk
+
 10. Lägga till sockets
+
 11. Skapa en timer för att visa olika vyer
+
 12. Göra en animation för visnings kortet
+
 13. Bestämma hur länge kortet med växel numret ska visas
+
 14. Notifiera server vid lågt batteri
+
 15. Vid offline visa växelnummer
+
 16. Demo video vid viloläge
 
 ### Testning
