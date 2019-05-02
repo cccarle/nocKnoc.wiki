@@ -95,7 +95,7 @@
 
 2. ~~Skapa streams för HTTP anrop~~
 
-3. Få streams informationen till presentationslagret
+3. ~~Få streams informationen till presentationslagret~~
 
 4. ~~Få den sökbara listan att fungera med stream~~
 
@@ -122,6 +122,8 @@
 15. Vid offline visa växelnummer
 
 16. Demo video vid viloläge
+
+17. Göra klart "Vem söker du?" vyn
 
 ### Testning
 
