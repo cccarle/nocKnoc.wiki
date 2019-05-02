@@ -160,7 +160,7 @@ Meridium erbjuder multipla resurser för att hosta systemets server. Företaget 
   <tr>
    <td>API
    </td>
-   <td>Slack
+   <td>[Slack](https://www.npmjs.com/package/slack)
    </td>
   </tr>
   <tr>
