@@ -99,19 +99,23 @@
 
 4. ~~Få den sökbara listan att fungera med stream~~
 
-5. Skapa navigering i applikationen
+5. ~~Skapa ny emulator likvärdig Samsung active 2~~
 
-6. Refaktorera koden i "Vem är du" sidan och lägga till functionalitet
+6. Skapa navigering i applikationen mellan vy 1 "Vem är du" och vy 2 "Vem söker du ? 
 
-7. Visa vilket steg du är på
+7. Skapa olika HTTP anrop beroende på vad användaren identifierar sig som i vy 1 "Vem är du"
 
-8. Lägga till en tillbaka-knapp
+8. Lägga till sockets
 
-9. Lägga till funktionalitet för att byta språk
+9. Refaktorera koden i "Vem är du" sidan och lägga till funktionalitet
 
-10. Lägga till sockets
+10. Visa vilket steg du är på
 
-11. Skapa en timer för att visa olika vyer
+11. Lägga till en tillbaka-knapp
+
+12. Lägga till funktionalitet för att byta språk
+
+13. Skapa en timer för att visa olika vyer
 
 12. Göra en animation för visnings kortet
 
@@ -128,8 +132,9 @@
 ### Testning
 
 1. Lära oss testing i "Flutter" 
-2. implementera tester kontiuneligt medan vi kodar
+2. implementera tester kontinuerligt medan vi kodar
+3. Testa olika respons beroende på vilken knapp som trycks på i första vyn "Vem söker du?" 
 
 
 ## Avklarade
-1. "Vem är du" sidan är klar utan functionalitet
+1. "Vem är du" sidan är klar utan funktionalitet
