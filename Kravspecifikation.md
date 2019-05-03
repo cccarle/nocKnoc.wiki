@@ -10,6 +10,12 @@
 * F7.	Kund ska kunna administrera applikationen. (lägga till/ta bort team, ge roller till anställda)
 * F8.	Ingen känslig information ska finnas tillgänglig på surfplattan.
 * F9.	API ska svara front-end applikationen med JSON-objekt.
+* F10.	API’et ska använda sig utav API nyckel för säkerehet.
+* F11. 	Administrering utav systemet ska ske via Slack “Slash commands”
+* F12.	Klienten ska meddelada server vid lågt batteri på enheten, meddelande ska skickas ut till anställda om detta.
+* F13. 	I sista and, om ingen accepterar att öppna, skall ett nummer till växeln presenteras på klienten
+* F14.	Möjlighet att byta språk på klienten mellan svenska/engelska
+* F15.	Skärmsläckare skall visas när klienten varit inaktiv i 1 min
 ## USABILITY
 * U1.	Systemet ska underlätta för både besökare och anställda
 * U2. 	Besökaren ska förstå vad denne ska trycka på utan större eftertanke
