@@ -328,3 +328,7 @@
    </td>
   </tr>
 </table>
+
+### Exekveringsdatum: 3/4-2019
+
+![unit](https://github.com/cccarle/nocKnoc/blob/master/resources/Sk%C3%A4rmavbild%202019-05-03%20kl.%2011.30.17.png)
