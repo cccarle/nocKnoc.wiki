@@ -1,1 +1,330 @@
-## Systemtest
+# Systemtest - Utfall
+
+
+### Exekveringsdatum: 26/3-2019
+
+
+<table>
+  <tr>
+   <td>ID
+   </td>
+   <td>Namn
+   </td>
+   <td>Utfall 
+   </td>
+   <td>Testare
+   </td>
+  </tr>
+  <tr>
+   <td>API1
+   </td>
+   <td>Hämta alla Slackanvändare
+   </td>
+   <td>PASS
+   </td>
+   <td>DS
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: Testet ger alla användare i ett JSON-objekt.
+   </td>
+  </tr>
+  <tr>
+   <td>API2
+   </td>
+   <td>Notfiera person och team
+   </td>
+   <td>FAIL
+   </td>
+   <td>DS
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: Får statuskod 404.
+   </td>
+  </tr>
+  <tr>
+   <td>API3
+   </td>
+   <td>Notifiera Kalmarkanalen i Slack
+   </td>
+   <td>FAIL
+   </td>
+   <td>DS
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar:Testfall 2 fungerar inte, kan inte hämta messageId.
+   </td>
+  </tr>
+</table>
+
+
+
+### Exekveringsdatum: 3/4-2019
+
+
+<table>
+  <tr>
+   <td>ID
+   </td>
+   <td>Namn
+   </td>
+   <td>Utfall 
+   </td>
+   <td>Testare
+   </td>
+  </tr>
+  <tr>
+   <td>API4
+   </td>
+   <td>Hämta alla teams.
+   </td>
+   <td>PASS
+   </td>
+   <td>JC
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: Testet ger alla teams i ett JSON-objekt.
+   </td>
+  </tr>
+  <tr>
+   <td>API1
+   </td>
+   <td>Hämta alla slackanvändare.
+   </td>
+   <td>PASS
+   </td>
+   <td>KE
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: team_id finns med i användarobjekten.
+   </td>
+  </tr>
+  <tr>
+   <td>API2
+   </td>
+   <td>Notifiera person och team
+   </td>
+   <td>PASS
+   </td>
+   <td>DS
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: Fungerade bra!
+   </td>
+  </tr>
+  <tr>
+   <td>API3
+   </td>
+   <td>Notifiera “fallback-kanal” i Slack
+   </td>
+   <td>FAIL
+   </td>
+   <td>KE
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: Får statuskod 404.
+   </td>
+  </tr>
+  <tr>
+   <td>API5
+   </td>
+   <td>Skicka meddelande till client via websocket vid accept-svar.
+   </td>
+   <td>FAIL
+   </td>
+   <td>DS
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: Ingen klient att testa emot. Varningstriangel visas i Slack.
+   </td>
+  </tr>
+  <tr>
+   <td>API6
+   </td>
+   <td>Skicka meddelande vid lågt batteri.
+   </td>
+   <td>FAIL
+   </td>
+   <td>JC
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: Meddelandet lyder: undefined, personer blir dock taggade.
+   </td>
+  </tr>
+  <tr>
+   <td>API7
+   </td>
+   <td> Slash-command, lista alla teams.
+   </td>
+   <td>FAIL
+   </td>
+   <td>KE
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: 404 client error.
+   </td>
+  </tr>
+  <tr>
+   <td>API8
+   </td>
+   <td> Slash-command, svartlista ett team.
+   </td>
+   <td>FAIL
+   </td>
+   <td>DS
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: Slash command existerar ej.
+   </td>
+  </tr>
+  <tr>
+   <td>API9
+   </td>
+   <td>Slash-command, lägg till ett team.
+   </td>
+   <td>FAIL
+   </td>
+   <td>JC
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: Slash command existerar ej.
+   </td>
+  </tr>
+  <tr>
+   <td>API10
+   </td>
+   <td>Slash-command, ta bort svartlistat team.
+   </td>
+   <td>FAIL
+   </td>
+   <td>KE
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: Slash command existerar ej.
+   </td>
+  </tr>
+  <tr>
+   <td>KLI1
+   </td>
+   <td>Presentera startskärm.
+   </td>
+   <td>PASS
+   </td>
+   <td>DS
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: Skärmen matchar bilden.
+   </td>
+  </tr>
+  <tr>
+   <td>KLI2
+   </td>
+   <td>Visa sökruta och lista användare
+   </td>
+   <td>FAIL
+   </td>
+   <td>KE
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: Bilden överensstämmer inte, bilden har ett förifyllt namn .
+   </td>
+  </tr>
+  <tr>
+   <td>KLI3
+   </td>
+   <td>Visa sökruta och lista användare
+   </td>
+   <td>FAIL
+   </td>
+   <td>DS
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: Karl Erelöf hittas ej i listan.
+   </td>
+  </tr>
+  <tr>
+   <td>KLI4
+   </td>
+   <td>Personen är inte tillgänglig.
+   </td>
+   <td>FAIL
+   </td>
+   <td>KE
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: Ej implementerat.
+   </td>
+  </tr>
+  <tr>
+   <td>KLI5
+   </td>
+   <td> Växel.
+   </td>
+   <td>FAIL
+   </td>
+   <td>DS
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: Ej implementerat.
+   </td>
+  </tr>
+  <tr>
+   <td>KLI6
+   </td>
+   <td> Gå till föregående sida.
+   </td>
+   <td>FAIL
+   </td>
+   <td>KE
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: Ej implementerat.
+   </td>
+  </tr>
+  <tr>
+   <td>KLI7
+   </td>
+   <td> Viloläge.
+   </td>
+   <td>FAIL
+   </td>
+   <td>DS
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: Ej implementerat.
+   </td>
+  </tr>
+  <tr>
+   <td>KLI8
+   </td>
+   <td>  Byta språk på applikationen.
+   </td>
+   <td>FAIL
+   </td>
+   <td>KE
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: Ej implementerat.
+   </td>
+  </tr>
+</table>
