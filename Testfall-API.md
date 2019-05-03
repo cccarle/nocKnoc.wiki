@@ -12,7 +12,9 @@ Förkrav
 
 Indata: URL ”localhost:5000/api/employees”
 
-Utdata: Ett JSON-objekt med alla Slackanvändare skall visas i bodyn och ge en statuskod 200.
+Utdata: Ett JSON-objekt skall visas i bodyn och ge en statuskod 200.
+
+Varje användarobjekt skall innehålla: id, real_name, images(icon och pic), team(id, name, handle, channels, users)
 
 Genomförande:
 1. Starta Postman och välj GET
@@ -22,7 +24,7 @@ Genomförande:
 ***
 
 
-### Testfall 2  - Notifiera person och team
+### Testfall 2  - Notifiera person och team.
 
 ID: API2
 
@@ -36,14 +38,14 @@ Indata:
 
 URL: ”localhost:5000/api/notify”
 
-Body: {“userId”: “UHGBX6H96” }
+Body: {“name”: “testman”, visitor: “visitor”, “channelId”: “CHDBED3DF” }
 
 Utdata: Personen som söks, samt alla i dennes team ska få meddelande i Slack om att någon söker specifik person (med det userId’t som är angett) och få möjlighet att acceptera eller avvisa notifieringen. Meddelandet skickas till teamets slack-kanal.
 
 Genomförande:
 1. Starta Postman och gör en POST
 2. Skriv in “[http://localhost:5000](http://localhost:5000)/api/notify” i request URL fältet.
-3. Mata in {“userId”: “UHGBX6H96” } i bodyn
+3. Mata in {“userId”: “UHGBX6H96” , “visitor”: “visitor”} i bodyn
 4. Välj format “raw”
 5. Välj sedan JSON(application/json)
 6. Klicka på knappen “Send”
@@ -53,12 +55,11 @@ Genomförande:
 
 ***
 
-
 ### Testfall 3  - Notifiera “fallback”-kanal i Slack.
 
 ID: API3
 
-Berör krav: F3
+Berör krav: 
 
 Förkrav
 *   Servern skall vara igång på “localhost:5000”.
@@ -72,7 +73,7 @@ Utdata: Kalmarkanalen ska få meddelande i Slack om att någon söker specifik p
 
 Genomförande:
 1. Starta Postman och gör en POST
-2. Skriv in “[http://localhost:5000](http://localhost:5000)/notifyall” i request URL fältet.
+2. Skriv in “[http://localhost:5000](http://localhost:5000)/api/notifyall” i request URL fältet.
 3. Mata in {“userId”: “UHGBX6H96”, “messageId”: “[message.id]” } i bodyn
 4. Välj format “raw”
 5. Välj sedan JSON(application/json)
@@ -107,6 +108,7 @@ Genomförande:
 
 ***
 
+
 ### Testfall 5 - Skicka meddelande till client via websocket vid accept-svar.
 
 ID: API5
@@ -123,13 +125,13 @@ Indata: Klicka på alternativet “Accept”.
 Utdata: Klienten skall presentera att en person är påväg. 
 
 Genomförande:
-
 1. Öppna slack, gå in på kanalen från testfall 2.
 2. Ett “block” skall visas med två alternativ “Accept” och “Decline”.
 3. Klicka på alternativet “Accept”.
 4. Klienten skall presentera att “användare x” är påväg.
 
 ***
+
 
 ### Testfall 6 - Skicka meddelande vid lågt batteri.
 
@@ -139,17 +141,24 @@ Berör krav: F12
 
 Förkrav:
 *   Servern skall vara igång på “localhost:5000”. 
-*   Hårdvaran skall ha en batterinivån under 10%.
+*   Postman skall vara installerat.
 
-Indata: 
+Indata: “localhost:5000/api/deviceInfo” body:{“battery”: ”10” }
 
-Utdata: Klienten kommer att skicka en notis till  “Slack-kanalen Device” att batteriet på hårdvaran är låg och behöver laddas.
+ 
+
+Utdata: Klienten kommer att skicka en notis till angiven Slack-kanal att batteriet på hårdvaran är låg och behöver laddas. Av admin utvalda personer skall även bli taggade i meddelandet.
 
 Genomförande:
-1. Öppna “Device” kanalen i Slack.
-2. En notis om att hårdvaran har en låg batterinivå skall presenteras.
+1. Starta Postman och välj POST.
+2. Skriv in  “localhost:5000/api/deviceInfo” i request URL fältet.
+3. Ange rätt parametrar i body(skicka som JSON).
+4. Tryck på knappen “Send”.
+5. Öppna Slack.
+6. Ett meddelande om att hårdvaran har en låg batterinivå skall presenteras.
 
 ***
+
 
 ### Testfall 7 - Slash-command, lista alla teams.
 
@@ -171,6 +180,7 @@ Genomförande:
 3. En lista med alla aktiva och svartlistade teams kommer att presenteras. 
 
 ***
+
 
 ### Testfall 8 - Slash-command, svartlista ett team.
 
@@ -203,7 +213,6 @@ ID: API9
 Berör krav: F11
 
 Förkrav:
-
 *   Slack skall vara öppnat.
 *   Servern skall vara igång. 
 
@@ -241,3 +250,5 @@ Genomförande:
 3. Meddelandet “#123 is now removed from blacklist” kommer att presenteras.
 4. Fortsätt från testfall 7 steg 2.
 5. “#test” skall listas under active teams.
+
+***
