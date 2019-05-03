@@ -2,7 +2,7 @@
 
 ### Testfall 1  - Presentera startskärm.
 
-ID: Klient 1
+ID: KLI1
 
 Berör krav: U2, U7, R2
 
@@ -24,13 +24,12 @@ Genomförande:
 
 ### Testfall 2  - Visa sökruta och lista användare
 
-ID: Klient 2
+ID: KLI2
 
 Berör krav: U2, U3, U7, U8
 
 Förkrav
 *   Klienten skall köras på en emulator eller hårdvara.
-*   Testfall 1.
 
 Indata: Välj en av de fyra alternativen. 
 
@@ -47,7 +46,7 @@ Genomförande:
 
 ### Testfall 3  - Sök efter en specifik person.
 
-ID: Klient 3
+ID: KLI3
 
 Berör krav: U5, F2, U8, U7
 
@@ -71,7 +70,7 @@ Genomförande:
 
 ### Testfall 4  - Personen är inte tillgänglig.
 
-ID: Klient 4
+ID: KLI4
 
 Berör krav: F3, F6, U5, U7
 
@@ -93,11 +92,12 @@ Genomförande:
 
 ### Testfall 5  - Växel.
 
-ID: Klient 5
+ID: KLI5
 
 Berör krav: U2, U3, U5, U7, U8, F13
 
 Förkrav
+
 *   Klienten skall köras på en emulator eller hårdvara.
 *   Testfall 4.
 
@@ -106,6 +106,7 @@ Indata:
 Utdata: [https://github.com/cccarle/nocKnoc/blob/master/UI/Search%20%E2%80%93%203.png](https://github.com/cccarle/nocKnoc/blob/master/UI/Search%20%E2%80%93%203.png)
 
 Genomförande:
+
 1. Påbörja från testfall 4 steg 2.
 2. Vänta 30 sekunder.
 3. Kontrollera att det som visas på skärmen överensstämmer med bilden ovan
@@ -113,14 +114,13 @@ Genomförande:
 ***
 
 
-### Testfall 5  - Gå till föregående sida.
+### Testfall 6  - Gå till föregående sida.
 
-ID: Klient 5
+ID: KLI6
 
 Berör krav: U2, U3, U5, U7, U8
 
 Förkrav
-
 *   Klienten skall köras på en emulator eller hårdvara.
 *   Testfall 2.
 
@@ -137,9 +137,9 @@ Genomförande:
 ***
 
 
-### Testfall 6  - Viloläge.
+### Testfall 7  - Viloläge.
 
-ID: Klient 6
+ID: KLI7
 
 Berör krav: U2, U7, U8, F15
 
@@ -161,13 +161,14 @@ Genomförande:
 ***
 
 
-### Testfall 7  - Byta språk på applikationen.
+### Testfall 8  - Byta språk på applikationen.
 
-ID: Klient 7
+ID: KLI8
 
 Berör krav: U2, U7, U8, F14, U1
 
 Förkrav
+
 *   Klienten skall köras på en emulator eller hårdvara.
 *   Testfall 1
 
@@ -176,6 +177,7 @@ Indata:
 Utdata: 
 
 Genomförande:
+
 1. Påbörja från testfall 1 steg 2
 2. Tryck på den brittiska flaggan.
 3. Kontrollera att all text står på Engelska.
