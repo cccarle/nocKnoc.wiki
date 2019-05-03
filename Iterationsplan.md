@@ -137,6 +137,7 @@
 |  Front-end: Styling av listView och startsidan  | 2h |  MT,CE | Avslutad |  |  |  |  |
 |  Front-end: Koppla ihop första vyn med andra vyn  | 1h |  MT,CE | Avslutad |  |  |  |  |
 |  Front-end: skapa ny emulator likvärdig Samsung active 2h  | 1 |  MT,CE | Avslutad |  |  |  |  |
+|  Front-end: Addera nya uppdaterade UI-bilder  | 20 min | CE | Avslutad |  |  |  |  |
 |  Back-end: Implementerat funktionalitet för deviceinfo  | 3h |  DS,KE | Påbörjad |  |  |  |  |
 |  Back-end: Hämta alla teams och användare  | 2h |  JC | Avslutad |  |  |  |  |
 |  Back-end: Hämta alla användare i teams  | 2h |  JC | Avslutad |  |  |  |  |
