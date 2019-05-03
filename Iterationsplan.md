@@ -145,6 +145,7 @@
 | Skapa sekvensdiagram - Get all users  | 4h | DS | Påbörjad |  |  |  |  |
 |  Skriva testfall  | 6h | KE | Avslutad |  |  |  |  |
 |  Skapa sekvensdiagram - Notify  | 4h | DS | Avslutad |  |  |  |  |
-|  Förberedelse för redovisning | 3h | DS | Påbörjad |  |  |  |  |
-|   |   |  |  |  |  |  |  |
+|  Förberedelse för redovisning | 3h | JC | Påbörjad |  |  |  |  |
+|  Föra över dokumentation docs-wiki | 2h  | DS, JC, KE  | Avslutad |  |  |  |  |
+|  Arbete med kravspec/backlog | 1h | DS | Avslutad |  |  |  |  |
 |   |  |  |  |  |  |  |  |
