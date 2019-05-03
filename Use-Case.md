@@ -46,7 +46,7 @@ Besökare
 1. Personen klickar på tillbaka knappen
 2. Fortsätt från main scenario steg 2. 
 *   5a. Användaren vet inte namnet på personen den ska besöka
-1. Användaren väljer "Jag vet inte vem jag söker"
+1. Användaren trycker på texten "Vet du inte vem du söker, klicka här!"
 2. Systemet berättar att en person är kontaktad.
 
 
@@ -82,8 +82,6 @@ Affärspartner
 1. Användare vill träffa en person på företaget
 2. Systemet frågar användaren “Vem är du?”
 3. Användaren väljer “Företagspartner”
-4. Systemet frågar “Vilket företag kommer du ifrån?*
-5. Användaren skriver in vilket företag den kommer ifrån*
 6. Systemet presenterar en lista på de personer användaren kan kontakta
 7. Användaren väljer en person
 8. Systemet presenterar ett meddelande om att personen är kontaktad
@@ -98,8 +96,8 @@ Affärspartner
 *   3a Personen väljer ett felaktigt alternativ.
 1. Personen klickar på tillbaka knappen
 2. Fortsätt från main scenario steg 2. 
-*   7a. Användaren vet inte namnet på personer den söker
-1. Användaren väljer att den inte vet vem den söker
+*   7a. Användaren vet inte vem den söker
+1. Användaren trycker på texten "Vet du inte vem du söker, klicka här!"
 2. Systemet presenterar ett meddelande om att någon är på väg
 
 	
