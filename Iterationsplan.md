@@ -121,3 +121,29 @@
 |   |   |  |  |  |  |  |  |
 |   |  |  |  |  |  |  |  |
 |  Skicka material till kursledning för Inception |  |  |  |  |  |  | Deadline 12:00 Fredag |
+
+## Iteration 5
+
+|  **Iteration 5 (Elaboration)** | **Tid** | **Ansvarig** | **Status** | **Påbörjat datum** | **Avslutat Datum** |  | **Information** |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  Handledarnöte |  | Samtliga | icke gjort |  |  |  |  |
+|  Skapa testrapport av systemtest | 30 min | KE | Påbörjad |  |  |  |  |
+|  Implementera feedback från referentgrupp | 8h | JC | Påbörjad |  |  |  |  |
+|  Front-end: Implementera HTTP anrop med BLOC | 5h | MT,CE  | Avslutad |  |  |  |  |
+|  Front-end: Implementara BLOC | 8 |  MT,CE | Avslutad |  |  |  |  |
+|  Front-end: Gör "Vem är du?"cards dynamiska | 2h |  MT,CE | Avslutad |  |  |  |  |
+|  Front-end: Skapa olika HTTP anrop beroende vilket  "vem är du" kort  | 4 |  MT,CE | Påbörjad |  |  |  |  |
+|  Front-end: Editera listview  | 2h |  MT,CE | Avslutad |  |  |  |  |
+|  Front-end: Styling av listView och startsidan  | 2h |  MT,CE | Avslutad |  |  |  |  |
+|  Front-end: Koppla ihop första vyn med andra vyn  | 1h |  MT,CE | Avslutad |  |  |  |  |
+|  Front-end: skapa ny emulator likvärdig Samsung active 2h  | 1 |  MT,CE | Avslutad |  |  |  |  |
+|  Back-end: Implementerat funktionalitet för deviceinfo  | 3h |  DS,KE | Påbörjad |  |  |  |  |
+|  Back-end: Hämta alla teams och användare  | 2h |  JC | Avslutad |  |  |  |  |
+|  Back-end: Hämta alla användare i teams  | 2h |  JC | Avslutad |  |  |  |  |
+|  Back-end: Kombinera teams/anv. till ett objekt  | 3h | JC | Påbörjad |  |  |  |  |
+| Skapa sekvensdiagram - Get all users  | 4h | DS | Påbörjad |  |  |  |  |
+|  Skriva testfall  | 6h | KE | Avslutad |  |  |  |  |
+|  Skapa sekvensdiagram - Notify  | 4h | DS | Avslutad |  |  |  |  |
+|  Förberedelse för redovisning | 3h | DS | Påbörjad |  |  |  |  |
+|   |   |  |  |  |  |  |  |
+|   |  |  |  |  |  |  |  |
