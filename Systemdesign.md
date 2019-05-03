@@ -5,3 +5,7 @@ Controllers hanterar och sorterar data från Slack innan den skickas vidare till
 
 ## Klientstruktur
 ![Client Diagram](https://github.com/cccarle/nocKnoc/blob/master/resources/client.png)
+
+## Sekvensdiagram
+![Sekvens-Notify](https://github.com/cccarle/nocKnoc/blob/master/resources/Sequence%20-%20Notification%20(1).png)
+Sekvensdiagramet visar flödet för serversidan när en SLack-kanal blir notifierad
