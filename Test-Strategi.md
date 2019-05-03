@@ -184,6 +184,9 @@ De manuella testerna sker löpande varje vecka och kommer vara huvudfokus när d
 
 Den eller de som implementerar en modul/funktionalitet/krav skall också skriva tester till dessa. 
 
+Systemtest kommer att exekveras i slutet av varje iteration. Utfallen av testerna kommer att presenteras i en tabell där vi specificerar vem som har exekverat testet, datum då vi utförde testet och vilket test.
+
+
 Testerna vara tydligt knutna till kravspecifikationen. 
 
 Eventuella buggar hanteras genom issues i Github. Den som upptäcker buggen ansvarar för att en issue skapas. 
