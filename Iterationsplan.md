@@ -141,7 +141,7 @@
 |  Back-end: Implementerat funktionalitet för deviceinfo  | 3h |  DS,KE | Påbörjad |  |  |  |  |
 |  Back-end: Hämta alla teams och användare  | 2h |  JC | Avslutad |  |  |  |  |
 |  Back-end: Hämta alla användare i teams  | 2h |  JC | Avslutad |  |  |  |  |
-|  Back-end: Kombinera teams/anv. till ett objekt  | 3h | JC | Påbörjad |  |  |  |  |
+|  Back-end: Kombinera teams/anv. till ett objekt  | 7h | JC | Påbörjad |  |  |  |  |
 | Skapa sekvensdiagram - Get all users  | 4h | DS | Påbörjad |  |  |  |  |
 |  Skriva testfall  | 6h | KE | Avslutad |  |  |  |  |
 |  Skapa sekvensdiagram - Notify  | 4h | DS | Avslutad |  |  |  |  |
