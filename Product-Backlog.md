@@ -123,6 +123,7 @@ Vårt flödet på product backlog är att den uppgiften som är överst i listan
 
 
 ## Avklarade
+
 18. "Vem är du" sidan är klar utan funktionalitet
 
 1. Implementera "Bloc" arkitektur
