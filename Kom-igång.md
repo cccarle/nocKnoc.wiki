@@ -25,3 +25,14 @@
     	3.2 Under inställningarna för varje Slash Comands 
 
 ***
+
+
+## Front-end
+
+### Starta applikationen
+
+1. Öppna Flutterprojektet i Visual Studio Code.
+2. Klicka på "No Devices" längst nere i högra hörnet, välj önskad emulator.
+3. Starta applikationen genom att klicka "F5" eller skriv "flutter run" i clientmappen i terminalen.
+
+
