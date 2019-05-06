@@ -92,6 +92,8 @@ Vårt flödet på product backlog är att den uppgiften som är överst i listan
 
 ### Funktionalitet 
 
+20.Göra applikationen provisorisk fungerande till uppvsiningen
+
 12.Göra en animation för visnings kortet(U2, U5, U4, U7).
 
 8.Lägga till sockets(F9).
