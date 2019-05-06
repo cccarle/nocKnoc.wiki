@@ -26,7 +26,9 @@
 * U5.	Besökaren ska få direkt feedback på skärmen att en notifiering har skickats till mottagaren/mottagarna
 * U6.	Besökaren ska konfirmera att denne tryckt på rätt mottagare med val om att avbryta
 * U7.	Applikationen på hårdvaran ska följa Meridiums grafiska profil
-* U8.	Besökare ska få feedback på dina klick på under 1 sek.
+* U8.	Besökare ska få feedback på dina klick på under 1 sek
+* U9.	Demo video vid viloläge
+
 ## RELIABILITY
 * R1.	Hårdvaran ska vara anpassad för utomhusbruk (ljusstyrka, väder, stöld)
 * R2.	Applikationen och API ska hantera eventuella fel utan att krascha.
