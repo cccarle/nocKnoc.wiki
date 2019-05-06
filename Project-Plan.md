@@ -44,25 +44,6 @@ Besökaren kommer få välja deras relation till företaget och beroende på val
 
 Målet är att vi ska leverera ett system som underlättar för besökare och dess kontaktpersoner när besökare kommer till byggnaden. Systemet ska bestå av en applikation, installerad på en surfplatta som är placerad vid entrédörren. Applikationen kommer att kommunicera med ett API som utvecklas till applikationen. Detta API kommer kopplas till Meridiums workspace i det digitala kommunikationsmedlet Slack som företaget huvudsakligen använder för kommunikation internt. APIt kommer att kommunicera med medlemmar i workspacet huvudsakligen genom teamkanaler men även genom direkta meddelanden till medlemmar och mot gemensamma kanaler för alla anställda på Kalmarkontoret. 
 
-
-### Liknande lösningar
-
-
-#### iLobby
-
-iLobby är ett incheckningssystem där besökare berättar vad de ska göra samt skriver vilka de är. Denna tjänst kan skicka notiser via SMS och email till den berörda på företaget. Detta system kräver mer arbete för besökaren då besökaren behöver skriva in data i flera fält. Notiser verkar även endast gå ut till den berörda och registrerar användaren i en besöksdatabas, vilket Meridium inte har som önskemål. De önskar att besökare får kontakt med ett helt team inne på företaget och att dörren öppnas. Registreringar krävs inte eftersom det inte finns något besökssystem för Meridium. Detta system är helt klart riktat till väldigt stora företag. 
-
-Besökaren får dock välja vem de är i tre olika alternativ:
-
-
-
-*   Visitor
-*   Contractor
-*   Making a delivery
-
-Detta kommer vi kunna ta nytta av när vi skriver vår applikation.
-
-
 ### Resursplan
 
 **Tidsbudget**
