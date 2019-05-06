@@ -17,6 +17,7 @@
 * F14.	Möjlighet att byta språk på klienten mellan svenska/engelska
 * F15.	Skärmsläckare skall visas när klienten varit inaktiv i 1 min
 * F16.	JSON-objekt som databas
+* F17.  Vid val av anställd ska det visas en lista med teams
 
 ## USABILITY
 * U1.	Systemet ska underlätta för både besökare och anställda
