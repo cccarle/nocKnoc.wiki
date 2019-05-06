@@ -42,5 +42,5 @@ Systemet ska kunna kommunicera mellan besökare och personal genom att presenter
 
 Besökaren ska enkelt kunna välja språk på applikationen (svenska/engelska).
 
-## Protyp bilder
+## Prototypbilder
 ![Image example of User interface](https://github.com/cccarle/nocKnoc/blob/master/UI/IMAGES.png)
