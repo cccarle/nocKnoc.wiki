@@ -5,14 +5,14 @@ Vårt flödet på product backlog är att den uppgiften som är överst i listan
 # Server/API
 
 
-1. Skicka notis till rätt anställd/team när någon söker.
+1. Skicka notis till rätt anställd/team när någon söker(F2, F4, F6).
 
     2.1. Skapa routes som tar emot en förfrågan om person att söka.
 
 
     2.2. Skicka meddelande till den personens team via bot.
 
-2. Hantera svar från bot via blocks.
+2. Hantera svar från bot via blocks(U4, U5, F4).
 
     ~~3.1. Skapa route som hanterar svar från Slack. KLAR~~
 
@@ -25,7 +25,7 @@ Vårt flödet på product backlog är att den uppgiften som är överst i listan
 
     3.4 Ta bort meddelandet vid Accept-svar
 
-3. Implementera socket.io för svar till klient.
+3. Implementera socket.io för svar till klient(F9, U5).
 
     4.1. Installera socket.io
 
@@ -35,22 +35,22 @@ Vårt flödet på product backlog är att den uppgiften som är överst i listan
 
     4.3. Hantera socket disconnect.
 
-4. Skicka meddelande till flera kanaler om första teamet inte kan.
+4. Skicka meddelande till flera kanaler om första teamet inte kan(F4, F3, F6).
 
     5.1. Ta bort meddelande från bot.
 
 
     5.2. Skicka meddelande till alla kanaler via bot.
 
-5. Skapa en administrationsmöjligheter med Slack commands.
+5. Skapa en administrationsmöjligheter med Slack commands(F11).
 
     6.1. Lägg till möjlighet att välja vilka teams som ska visas i klienten.
 
 
     6.3. Hantera sparad data i settings.json.
 
-6. Sätta upp ett JSON-objekt som databas, som sparar inställningar.
-7. Notifiera i slack när batteri är lågt
+6. Sätta upp ett JSON-objekt som databas, som sparar inställningar(F7, F16).
+7. Notifiera i slack när batterinivån är lågt(F12, F2).
 
     ~~8.1. Lägg till route för ta emot infon från klient - KLAR~~
 
@@ -63,22 +63,22 @@ Vårt flödet på product backlog är att den uppgiften som är överst i listan
 
     8.4 Spara ändringar i settings.json
 
-8. Implementera API-nyckel.
+8. Implementera API-nyckel(F10).
 
     9.1 Skapa nyckel i .env. Hasha med crypto. 
 
 
     9.2. Skapa middleware i alla routes som kollar klientens API-nyckel
 
-9. Skapa möjlighet för admin att skapa/ta bort API-nyckel.
+9. Skapa möjlighet för admin att skapa/ta bort API-nyckel(F10).
 
 
 ## Avklarade
 
 
 
-1. Skapa en bot för interaktion med Slack.
-2. Skapa route som ger alla anställda som svar.
+1. Skapa en bot för interaktion med Slack(F2, F3, F4, F6, F12).
+2. Skapa route som ger alla anställda som svar(F2, F9).
 
     1.1. Hämta alla användare från Slack.
 
@@ -92,27 +92,27 @@ Vårt flödet på product backlog är att den uppgiften som är överst i listan
 
 ### Funktionalitet 
 
-12.Göra en animation för visnings kortet
+12.Göra en animation för visnings kortet(U2, U5, U4, U7).
 
-8.Lägga till sockets
+8.Lägga till sockets(F9).
 
-19.Göra klart "Vem söker du?" vyn
+19.Göra klart "Vem söker du?" vyn(U2, U7).
 
-7.Skapa olika HTTP anrop beroende på vad användaren identifierar sig som i vy 1 "Vem är du"
+7.Skapa olika HTTP anrop beroende på vad användaren identifierar sig som i vy 1 "Vem är du"(F10, U5, U8).
 
-10.Visa vilket steg du är på
+10.Visa vilket steg du är på(U1, U7, U2).
 
-12.Lägga till funktionalitet för att byta språk
+12.Lägga till funktionalitet för att byta språk(F14).
 
-13.Skapa en timer för att visa olika vyer
+13.Skapa en timer för att visa olika vyer(F3).
 
-15.Notifiera server vid lågt batteri
+15.Notifiera server vid lågt batteri(F12).
 
-16.Vid offline visa växelnummer
+16.Vid offline visa växelnummer(F13).
 
-14.Bestämma hur länge kortet med växel numret ska visas
+14.Bestämma hur länge kortet med växel numret ska visas(F13).
 
-17.Demo video vid viloläge
+17.Demo video vid viloläge(U9).
 
 
 ### Testning
