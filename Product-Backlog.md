@@ -100,7 +100,7 @@ Vårt flödet på product backlog är att den uppgiften som är överst i listan
 
 19.Göra klart "Vem söker du?" vyn(U2, U7).
 
-7.Skapa olika HTTP anrop beroende på vad användaren identifierar sig som i vy 1 "Vem är du"(F10, U5, U8).
+7.Skapa olika HTTP anrop beroende på vad användaren identifierar sig som i vy 1 "Vem är du"(F18,F10, U5, U8).
 
 10.Visa vilket steg du är på(U1, U7, U2).
 
