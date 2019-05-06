@@ -6,18 +6,18 @@ Visionen med detta projekt är att vi ska leverera en lösning som underlättar 
 Systemet skall ersätta den befintliga papperslappen på entrédörren, med ett enklare och smidigare system.
 
 
-## Besökaren
+### Besökaren
 
 Det ska bli enkelt för besökaren utanför byggnaden att ta kontakt med rätt person innanför dörrarna. Besökaren ska veta hur denne ska ta kontakt med företaget även om den inte har ett namn på en person.
 
 Systemet kommer för besökaren att presenteras via en tablet (surfplatta) och presentera en enkel guide till rätt person för besökaren för att sedan kontakta denna person via Meridiums workspace på kommunikationsplattformen Slack. Besökaren ska inte bli stående utanför om personen den söker inte är tillgänglig. Besökaren ska behöva göra max tre klick på skärmen för att göra det enklare än hur det är i nuläget. Besökaren ska även få bekräftelse på att en person är påväg för att öppna dörren. 
 
 
-## Personalen
+### Personalen
 
 Vår vision är att denna lösning kommer att underlätta för de anställda då rätt person kommer att få notifiering när denne får besök. Detta kommer bidra till enkelhet för personal och besökare då den rätta kontakten sker redan vid ytterdörren. Personalen kommer bara behöva bli informerade av besök om besöket berör dem eller en närstående kollega. 
 
-### Liknande lösningar
+## Liknande lösningar
 
 
 #### iLobby
