@@ -65,7 +65,7 @@ Vårt flöde på product backlog är att den uppgiften som är överst i listan 
 
 8. Implementera API-nyckel(F10).
 
-    8.1 Skapa nyckel i .env. Hasha med crypto. 
+    8.1. Skapa nyckel i .env. Hasha med crypto. 
 
 
     8.2. Skapa middleware i alla routes som kollar klientens API-nyckel
