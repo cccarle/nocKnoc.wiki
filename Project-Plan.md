@@ -174,4 +174,6 @@ Detta kommer innebära att varje person har egna ansvarsområden och att dessa b
 
 Vi kommer främst använda oss utav delade dokument i google docs vid dokumentation, detta passar oss bra med tanke på den platta organisationen och rörliga ansvarsområden. Dokumenten kommer i slutet av varje iteration kopieras till GitHub-wikin för att ha någon slags versionshantering på dokumenten.
 
-Koden kommer versionshanteras via ett delat Github repo. Där vi har två branches en för server och en för klient. Arbetsdagen börjas med att alla i organisationen gör en git pull för att hämta den senaste versionen på systemet. I slutet på varje arbetsdag så mergar vi ihop de nya implementationerna och går igenom möjliga konflikter. 
+Koden kommer versionshanteras via ett delat Github repo. Där vi har två branches en för server och en för klient. Arbetsdagen börjas med att alla i organisationen gör en git pull för att hämta den senaste versionen på systemet. I slutet på varje arbetsdag så mergar vi ihop de nya implementationerna och går igenom möjliga konflikter.
+
+Det finns guider för att [installera Flutter](https://github.com/cccarle/nocKnoc/wiki/Flutter-Installation), samt [rutiner vid daglig uppstart](https://github.com/cccarle/nocKnoc/wiki/Kom-ig%C3%A5ng).
