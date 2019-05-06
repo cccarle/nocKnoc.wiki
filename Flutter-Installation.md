@@ -23,7 +23,7 @@ touch ~/.bash_profile; open ~/.bash_profile
 ```
 export PATH="$PATH_TO_WHERE_YOU_PLACED_YOUR_FLUTTER_FOLDER"
 
-example : export PATH="$PATH:/Users/carleinarsson/documents/flutter/bin"
+example : export PATH="$PATH:/Users/{DINANVÄNDARE}/documents/flutter/bin"
 ```
 
 3. **Save** your .bash_profile file
