@@ -44,13 +44,13 @@ Besökaren ska enkelt kunna välja språk på applikationen (svenska/engelska).
 
 ## Baskrav
 De baskrav vi indentifierat och jobbar efter är;
-1. Applikationen ska underlätta för Meridiums besökare
-2. Applikationen ska underlätta för Meridiums anställda
+1. Applikationen ska underlätta för Meridiums besökare.
+2. Applikationen ska underlätta för Meridiums anställda.
 3. Meddelande om att person söks ska i första hand gå ut till den personens team, i andra hand en generell kanal. 
 4. Meddelandet skall kunna besvaras av de anställda. 
 5. Systemet ska vara lättare och mindre tidskrävande än den nuvarande lappen på dörren.
-6. Hårdvaran ska att vara en tablet som klarar utomhusbruk
-7. Applikationen skall ha ett grafiskt UI som följer Meridiums grafiska profil
+6. Hårdvaran ska att vara en tablet som klarar utomhusbruk.
+7. Applikationen skall ha ett grafiskt UI som följer Meridiums grafiska profil.
 
 
 ## Prototypbilder
