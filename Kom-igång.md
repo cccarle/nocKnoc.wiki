@@ -15,7 +15,7 @@
 
 
 
-1. Via temrinalen, starta Ngrok på port 5000. mata in “ngrok http 5000”.
+1. Via terminalen, starta Ngrok på port 5000. mata in “ngrok http 5000”.
 2. Kopiera URL från temrinalen
 3. Lägg in denna URL i insällningarna för Slack-applikationen
 
