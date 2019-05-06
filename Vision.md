@@ -15,7 +15,7 @@ Systemet kommer för besökaren att presenteras via en tablet (surfplatta) och p
 
 ### Personalen
 
-Vår vision är att denna lösning kommer att underlätta för de anställda då rätt person kommer att få notifiering när denne får besök. Detta kommer bidra till enkelhet för personal och besökare då den rätta kontakten sker redan vid ytterdörren. Personalen kommer bara behöva bli informerade av besök om besöket berör dem eller en närstående kollega. 
+Vår vision är att denna lösning kommer att underlätta för de anställda då rätt person kommer att få notifiering i Slack när denne får besök. Detta kommer bidra till enkelhet för personal och besökare då den rätta kontakten sker redan vid ytterdörren. Personalen kommer bara behöva bli informerade av besök om besöket berör dem eller en närstående kollega. 
 
 ## Liknande lösningar
 
@@ -38,9 +38,20 @@ Detta kommer vi kunna ta nytta av när vi skriver vår applikation.
 
 Hårdvaran kommer att vara en tablet som klarar utomhusbruk.
 
-Systemet ska kunna kommunicera mellan besökare och personal genom att presentera ett grafiskt UI som följer Meridiums grafiska profil för kunden genom surfplattan och prata med personalen genom slack. 
+Systemet ska kunna kommunicera mellan besökare och personal genom att presentera ett grafiskt UI som följer Meridiums grafiska profil för kunden genom surfplattan och prata med personalen genom Slack. 
 
 Besökaren ska enkelt kunna välja språk på applikationen (svenska/engelska).
+
+## Baskrav
+De baskrav vi indentifierat och jobbar efter är;
+1. Applikationen ska underlätta för Meridiums besökare
+2. Applikationen ska underlätta för Meridiums anställda
+3. Meddelande om att person söks ska i första hand gå ut till den personens team, i andra hand en generell kanal. 
+4. Meddelandet skall kunna besvaras av de anställda. 
+5. Systemet ska vara lättare och mindre tidskrävande än den nuvarande lappen på dörren.
+6. Hårdvaran ska att vara en tablet som klarar utomhusbruk
+7. Applikationen skall ha ett grafiskt UI som följer Meridiums grafiska profil
+
 
 ## Prototypbilder
 ![Image example of User interface](https://github.com/cccarle/nocKnoc/blob/master/UI/IMAGES.png)
