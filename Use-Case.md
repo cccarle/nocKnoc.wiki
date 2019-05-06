@@ -1,5 +1,6 @@
 # Front End
 
+Vi har tidigt i projektet tagit fram ett antal use cases för att få en bredare förståelse över hur systemet kommer att fungera. Dessa har hjälpt oss identifiera möjliga krav och funktionalitet samt en del testfall. Dessa use cases kommer att uppdateras vid eventuella ändringar.
 
 ## UC1 Besökare vill kontakta någon
 
