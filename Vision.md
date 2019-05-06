@@ -52,6 +52,7 @@ De baskrav vi indentifierat och jobbar efter är;
 6. Systemet ska vara lättare och mindre tidskrävande än den nuvarande lappen på dörren.
 7. Hårdvaran ska att vara en tablet som klarar utomhusbruk.
 8. Applikationen skall ha ett grafiskt UI som följer Meridiums grafiska profil.
+9. Systemet ska vara säkert och inte äventyra säkerhet/känslig information på Meridium.
 
 
 ## Prototypbilder
