@@ -1,6 +1,6 @@
 # Main requirements
 
-Vårt flöde på product backlog är att den uppgiften som är överst i listan är det mest prioriterade.
+Vårt flöde på product backlog är att den uppgiften som är överst i listan är det mest prioriterade. Varje prioriterat krav är kopplat till ett/flera specifika krav.
 
 # Server/API
 
