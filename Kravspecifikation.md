@@ -16,6 +16,8 @@
 * F13. 	I sista and, om ingen accepterar att öppna, skall ett nummer till växeln presenteras på klienten
 * F14.	Möjlighet att byta språk på klienten mellan svenska/engelska
 * F15.	Skärmsläckare skall visas när klienten varit inaktiv i 1 min
+* F16.	JSON-objekt som databas
+
 ## USABILITY
 * U1.	Systemet ska underlätta för både besökare och anställda
 * U2. 	Besökaren ska förstå vad denne ska trycka på utan större eftertanke
