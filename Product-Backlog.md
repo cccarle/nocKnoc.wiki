@@ -92,27 +92,27 @@ Vårt flödet på product backlog är att den uppgiften som är överst i listan
 
 ### Funktionalitet 
 
-12. Göra en animation för visnings kortet
+12.Göra en animation för visnings kortet
 
-8. Lägga till sockets
+8.Lägga till sockets
 
-19. Göra klart "Vem söker du?" vyn
+19.Göra klart "Vem söker du?" vyn
 
-7. Skapa olika HTTP anrop beroende på vad användaren identifierar sig som i vy 1 "Vem är du"
+7.Skapa olika HTTP anrop beroende på vad användaren identifierar sig som i vy 1 "Vem är du"
 
-10. Visa vilket steg du är på
+10.Visa vilket steg du är på
 
-12. Lägga till funktionalitet för att byta språk
+12.Lägga till funktionalitet för att byta språk
 
-13. Skapa en timer för att visa olika vyer
+13.Skapa en timer för att visa olika vyer
 
-15. Notifiera server vid lågt batteri
+15.Notifiera server vid lågt batteri
 
-16. Vid offline visa växelnummer
+16.Vid offline visa växelnummer
 
-14. Bestämma hur länge kortet med växel numret ska visas
+14.Bestämma hur länge kortet med växel numret ska visas
 
-17. Demo video vid viloläge
+17.Demo video vid viloläge
 
 
 ### Testning
@@ -124,20 +124,20 @@ Vårt flödet på product backlog är att den uppgiften som är överst i listan
 
 ## Avklarade
 
-18. "Vem är du" sidan är klar utan funktionalitet
+18."Vem är du" sidan är klar utan funktionalitet
 
-1. Implementera "Bloc" arkitektur
+1.Implementera "Bloc" arkitektur
 
-2. Skapa streams för HTTP anrop
+2.Skapa streams för HTTP anrop
 
-3. Få streams informationen till presentationslagret
+3.Få streams informationen till presentationslagret
 
-4. Få den sökbara listan att fungera med stream
+4.Få den sökbara listan att fungera med stream
 
-5. Skapa ny emulator likvärdig Samsung active
+5.Skapa ny emulator likvärdig Samsung active
 
-9. Refaktorera koden i "Vem är du" sidan och lägga till funktionalitet
+9.Refaktorera koden i "Vem är du" sidan och lägga till funktionalitet
 
-6. Skapa navigering i applikationen mellan vy 1 "Vem är du" och vy 2 "Vem söker du ? 
+6.Skapa navigering i applikationen mellan vy 1 "Vem är du" och vy 2 "Vem söker du ? 
 
-11. Lägga till en tillbaka-knapp
+11.Lägga till en tillbaka-knapp
