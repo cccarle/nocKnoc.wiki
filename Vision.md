@@ -1,5 +1,6 @@
 # Vision
 
+Meridium är ett konsultföretag som huvudsakligen arbetar med utveckling mot webben. De finns idag både i Kalmar och i Stockholm. Meridium Kalmar har precis flyttat till sina nybyggda lokaler där de kommer fullfölja sina planer på att expandera. På Meridiums nya byggnad i Kalmar har de idag ett problem. Deras entrédörr går endast att öppna via nyckeltagg eller från insidan och personalen befinner sig två våningar ovanför entrédörren. Detta gör att besökare idag hamnar utanför dörren där en papperslapp presenterar ett telefonnummer till Meridiums växel. 
 Visionen med detta projekt är att vi ska leverera en lösning som underlättar för besökare och Meridiums anställda när besökare kommer till byggnaden. 
 
 Systemet skall ersätta den befintliga papperslappen på entrédörren, med ett enklare och smidigare system.
