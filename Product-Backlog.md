@@ -6,17 +6,17 @@ Vårt flöde på product backlog är att den uppgiften som är överst i listan 
 
 
 
-3. Implementera socket.io för svar till klient(F9, U5).
+* S3. Implementera socket.io för svar till klient(F9, U5).
 
-    3.1. Installera socket.io
-
-
-    3.2. Emit till socket id.
+    * Installera socket.io
 
 
-    3.3. Hantera socket disconnect.
+    * Emit till socket id.
 
-S10. Ta hand om fel och returnera felkod till klienten ()
+
+    * Hantera socket disconnect.
+
+* S10. Ta hand om fel och returnera felkod till klienten ()
 
 * S4. Skicka meddelande till flera kanaler om första teamet inte kan(F4, F3, F6).
 
@@ -25,15 +25,15 @@ S10. Ta hand om fel och returnera felkod till klienten ()
 
     * Skicka meddelande till alla kanaler via bot.
 
-5. Skapa en administrationsmöjligheter med Slack commands(F11).
+* S5. Skapa en administrationsmöjligheter med Slack commands(F11).
 
     5.1. Lägg till möjlighet att välja vilka teams som ska visas i klienten.
 
 
     5.3. Hantera sparad data i settings.json.
 
-6. Sätta upp ett JSON-objekt som databas, som sparar inställningar(F7, F16).
-7. Notifiera i slack när batterinivån är lågt(F12, F2).
+* S6. Sätta upp ett JSON-objekt som databas, som sparar inställningar(F7, F16).
+* S7. Notifiera i slack när batterinivån är lågt(F12, F2).
 
     ~~7.1. Lägg till route för ta emot infon från klient - KLAR~~
 
@@ -46,18 +46,18 @@ S10. Ta hand om fel och returnera felkod till klienten ()
 
     7.4 Spara ändringar i settings.json
 
-8. Implementera API-nyckel(F10).
+* S8. Implementera API-nyckel(F10).
 
     8.1. Skapa nyckel i .env. Hasha med crypto. 
 
 
     8.2. Skapa middleware i alla routes som kollar klientens API-nyckel
 
-9. Skapa möjlighet för admin att skapa/ta bort API-nyckel(F10).
+* S9. Skapa möjlighet för admin att skapa/ta bort API-nyckel(F10).
 
 
 ## Avklarade
-2. Hantera svar från bot via blocks(U4, U5, F4, F18).
+* S2. Hantera svar från bot via blocks(U4, U5, F4, F18).
 
     2.1. Skapa route som hanterar svar från Slack. KLAR
 
@@ -65,7 +65,7 @@ S10. Ta hand om fel och returnera felkod till klienten ()
 
     2.4 Ändra meddelandet vid Accept-svar
 
-1. Skicka notis till rätt anställd/team när någon söker(F2, F4, F6).
+* S1. Skicka notis till rätt anställd/team när någon söker(F2, F4, F6).
 
     1.1. Skapa routes som tar emot en förfrågan om person att söka.
 
