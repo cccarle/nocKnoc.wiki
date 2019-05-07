@@ -35,10 +35,10 @@ Vårt flöde på product backlog är att den uppgiften som är överst i listan 
 * S6. Sätta upp ett JSON-objekt som databas, som sparar inställningar(F7, F16).
 * S7. Notifiera i slack när batterinivån är lågt(F12, F2).
 
-    ~~* Lägg till route för ta emot infon från klient - KLAR~~
+    * ~~Lägg till route för ta emot infon från klient - KLAR~~
 
 
-    ~~* Bot notifierar i general Slack-kanal om lågt batteri - KLAR~~
+    * ~~Bot notifierar i general Slack-kanal om lågt batteri - KLAR~~
 
 
     * Implementera Slash-commands för att ändra mottagarkanal och personer som ska taggas.
