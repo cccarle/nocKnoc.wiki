@@ -27,31 +27,31 @@ Vårt flöde på product backlog är att den uppgiften som är överst i listan 
 
 * S5. Skapa en administrationsmöjligheter med Slack commands(F11).
 
-    5.1. Lägg till möjlighet att välja vilka teams som ska visas i klienten.
+    * Lägg till möjlighet att välja vilka teams som ska visas i klienten.
 
 
-    5.3. Hantera sparad data i settings.json.
+    * Hantera sparad data i settings.json.
 
 * S6. Sätta upp ett JSON-objekt som databas, som sparar inställningar(F7, F16).
 * S7. Notifiera i slack när batterinivån är lågt(F12, F2).
 
-    ~~7.1. Lägg till route för ta emot infon från klient - KLAR~~
+    ~~* Lägg till route för ta emot infon från klient - KLAR~~
 
 
-    ~~7.2. Bot notifierar i general Slack-kanal om lågt batteri - KLAR~~
+    ~~* Bot notifierar i general Slack-kanal om lågt batteri - KLAR~~
 
 
-    7.3 Implementera Slash-commands för att ändra mottagarkanal och personer som ska taggas.
+    * Implementera Slash-commands för att ändra mottagarkanal och personer som ska taggas.
 
 
-    7.4 Spara ändringar i settings.json
+    * Spara ändringar i settings.json
 
 * S8. Implementera API-nyckel(F10).
 
-    8.1. Skapa nyckel i .env. Hasha med crypto. 
+    * Skapa nyckel i .env. Hasha med crypto. 
 
 
-    8.2. Skapa middleware i alla routes som kollar klientens API-nyckel
+    * Skapa middleware i alla routes som kollar klientens API-nyckel
 
 * S9. Skapa möjlighet för admin att skapa/ta bort API-nyckel(F10).
 
@@ -59,18 +59,18 @@ Vårt flöde på product backlog är att den uppgiften som är överst i listan 
 ## Avklarade
 * S2. Hantera svar från bot via blocks(U4, U5, F4, F18).
 
-    2.1. Skapa route som hanterar svar från Slack. KLAR
+    * Skapa route som hanterar svar från Slack. KLAR
 
-    2.2. Validera svar. (middleware)
+    * Validera svar. (middleware)
 
-    2.4 Ändra meddelandet vid Accept-svar
+    * Ändra meddelandet vid Accept-svar
 
 * S1. Skicka notis till rätt anställd/team när någon söker(F2, F4, F6).
 
-    1.1. Skapa routes som tar emot en förfrågan om person att söka.
+    * Skapa routes som tar emot en förfrågan om person att söka.
 
 
-    1.2. Skicka meddelande till den personens team via bot.
+    * Skicka meddelande till den personens team via bot.
 
 NN. Skapa en bot för interaktion med Slack(F2, F3, F4, F6, F12). <br>
 <br>
