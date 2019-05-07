@@ -5,13 +5,6 @@ Vårt flöde på product backlog är att den uppgiften som är överst i listan 
 # Server/API
 
 
-1. Skicka notis till rätt anställd/team när någon söker(F2, F4, F6).
-
-    1.1. Skapa routes som tar emot en förfrågan om person att söka.
-
-
-    1.2. Skicka meddelande till den personens team via bot.
-
 2. Hantera svar från bot via blocks(U4, U5, F4).
 
     ~~2.1. Skapa route som hanterar svar från Slack. KLAR~~
@@ -75,18 +68,20 @@ Vårt flöde på product backlog är att den uppgiften som är överst i listan 
 
 ## Avklarade
 
+1. Skicka notis till rätt anställd/team när någon söker(F2, F4, F6).
+
+    1.1. Skapa routes som tar emot en förfrågan om person att söka.
 
 
-1. Skapa en bot för interaktion med Slack(F2, F3, F4, F6, F12).
-2. Skapa route som ger alla anställda som svar(F2, F9).
+    1.2. Skicka meddelande till den personens team via bot.
 
-    2.1. Hämta alla användare från Slack.
+NN. Skapa en bot för interaktion med Slack(F2, F3, F4, F6, F12). <br>
+<br>
+NN. Skapa route som ger alla anställda som svar(F2, F9).
 
-
-    2.2. Sortera ut relevant data.
-
-
-    2.3. Svara med det sorterade objektet.
+    NN.1. Hämta alla användare från Slack.
+    NN.2. Sortera ut relevant data.
+    NN.3. Svara med det sorterade objektet.
 
 # Klient
 
