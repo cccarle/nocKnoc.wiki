@@ -20,10 +20,10 @@ S10. Ta hand om fel och returnera felkod till klienten ()
 
 S4. Skicka meddelande till flera kanaler om första teamet inte kan(F4, F3, F6).
 
-    4.1. Ta bort meddelande från bot.
+    S4.1. Ta bort meddelande från bot.
 
 
-    4.2. Skicka meddelande till alla kanaler via bot.
+    S4.2. Skicka meddelande till alla kanaler via bot.
 
 5. Skapa en administrationsmöjligheter med Slack commands(F11).
 
