@@ -10,7 +10,7 @@ Vårt flöde på product backlog är att den uppgiften som är överst i listan 
     ~~2.1. Skapa route som hanterar svar från Slack. KLAR~~
 
 
-    ~~2.2. Validera svar. (middleware)
+    ~~2.2. Validera svar. (middleware)~~
 
 
     2.3. Skicka svar till klient via socket.id.
