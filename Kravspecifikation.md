@@ -19,7 +19,7 @@ Baskraven som dessa krav härstammar ifrån står inom parates efter kraven.
 * F15.	Skärmsläckare skall visas när klienten varit inaktiv i 1 min (7)
 * F16.	JSON-objekt som databas (9)
 * F17.  Vid val av "anställd" som besökare, ska det visas en lista med teams (1, 2, 3)
-* F18. Inkommande requests skall valideras att de kommer ifrån Slack
+* F18. Inkommande requests skall valideras att de kommer ifrån Slack (9)
 
 ## USABILITY
 * U1.	Systemet ska underlätta för både besökare och anställda (1, 2, 6)
