@@ -17,6 +17,13 @@ Vårt flöde på product backlog är att den uppgiften som är överst i listan 
     * Hantera socket disconnect.
 
 * S10. Ta hand om fel och returnera felkod till klienten (R2)
+    * Skapa catchblock i samtliga apiRoutes
+
+    * Skapa Modul för felhantering
+
+    * Skapa funktion för att hantera slack-api errors
+
+    * Ta hand om interna kodproblem
 
 * S4. Skicka meddelande till flera kanaler om första teamet inte kan(F4, F3, F6).
 
