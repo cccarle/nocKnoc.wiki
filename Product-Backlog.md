@@ -5,7 +5,7 @@ Vårt flöde på product backlog är att den uppgiften som är överst i listan 
 # Server/API
 
 
-2. Hantera svar från bot via blocks(U4, U5, F4).
+2. Hantera svar från bot via blocks(U4, U5, F4, F18).
 
     ~~2.1. Skapa route som hanterar svar från Slack. KLAR~~
 
