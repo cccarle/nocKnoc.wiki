@@ -109,6 +109,8 @@ NN. Skapa route som ger alla anställda som svar(F2, F9).
 
 14.Bestämma hur länge kortet med växel numret ska visas(F13).
 
+21.Sorterbar lista
+
 17.Demo video vid viloläge(U9).
 
 
