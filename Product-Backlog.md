@@ -18,7 +18,7 @@ Vårt flöde på product backlog är att den uppgiften som är överst i listan 
 
 S10. Ta hand om fel och returnera felkod till klienten ()
 
-4. Skicka meddelande till flera kanaler om första teamet inte kan(F4, F3, F6).
+S4. Skicka meddelande till flera kanaler om första teamet inte kan(F4, F3, F6).
 
     4.1. Ta bort meddelande från bot.
 
