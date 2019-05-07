@@ -5,18 +5,6 @@ Vårt flöde på product backlog är att den uppgiften som är överst i listan 
 # Server/API
 
 
-2. Hantera svar från bot via blocks(U4, U5, F4, F18).
-
-    ~~2.1. Skapa route som hanterar svar från Slack. KLAR~~
-
-
-    ~~2.2. Validera svar. (middleware)~~
-
-
-    2.3. Skicka svar till klient via socket.id.
-
-
-    2.4 Ändra meddelandet vid Accept-svar
 
 3. Implementera socket.io för svar till klient(F9, U5).
 
@@ -67,6 +55,13 @@ Vårt flöde på product backlog är att den uppgiften som är överst i listan 
 
 
 ## Avklarade
+2. Hantera svar från bot via blocks(U4, U5, F4, F18).
+
+    2.1. Skapa route som hanterar svar från Slack. KLAR
+
+    2.2. Validera svar. (middleware)
+
+    2.4 Ändra meddelandet vid Accept-svar
 
 1. Skicka notis till rätt anställd/team när någon söker(F2, F4, F6).
 
