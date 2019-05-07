@@ -16,7 +16,7 @@ Vårt flöde på product backlog är att den uppgiften som är överst i listan 
     2.3. Skicka svar till klient via socket.id.
 
 
-    2.4 Ta bort meddelandet vid Accept-svar
+    2.4 Ändra meddelandet vid Accept-svar
 
 3. Implementera socket.io för svar till klient(F9, U5).
 
