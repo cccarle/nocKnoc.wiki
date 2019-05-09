@@ -264,6 +264,10 @@
    <td colspan="4" >Kommentar: 
    </td>
   </tr>
+<tr>
+   <td colspan="2" >Godkända tester: -/18 
+   </td>
+  </tr>
 </table>
 
 
