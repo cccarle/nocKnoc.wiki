@@ -1,5 +1,7 @@
 ## Testfall API
 
+OBS: Notera millisekunder samt slack workspace i kommentarsfältet för varje API-test
+
 ### Testfall 1  - Hämta alla Slackanvändare.
 
 ID: API1
@@ -143,7 +145,7 @@ Förkrav:
 *   Servern skall vara igång på “localhost:5000”. 
 *   Postman skall vara installerat.
 
-Indata: ```localhost:5000/api/deviceInfo” body:{“battery”: ”10” }```
+Indata: ```localhost:5000/api/deviceInfo” body:{“message”: ”Batterinivå låg” }```
 
  
 
