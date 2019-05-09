@@ -26,7 +26,7 @@
    </td>
   </tr>
   <tr>
-   <td colspan="4" >Kommentar: Testet ger alla användare i ett JSON-objekt.
+   <td colspan="4" >Kommentar: 
    </td>
   </tr>
   <tr>
@@ -86,7 +86,7 @@
    </td>
   </tr>
   <tr>
-   <td colspan="4" >Kommentar: Testet ger alla teams i ett JSON-objekt.
+   <td colspan="4" >Kommentar: 
    </td>
   </tr>
   <tr>
@@ -114,7 +114,7 @@
    </td>
   </tr>
   <tr>
-   <td colspan="4" >Kommentar: Fungerade bra!
+   <td colspan="4" >Kommentar:
    </td>
   </tr>
   <tr>
