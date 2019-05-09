@@ -40,8 +40,8 @@
 
 [Use Cases](https://github.com/cccarle/nocKnoc/wiki/Use-Case)
 
-## Arbetsflöde
+## Rutiner
 
-[Kom Igång](https://github.com/cccarle/nocKnoc/wiki/Kom-ig%C3%A5ng)
+[Dagliga uppstartsrutiner](https://github.com/cccarle/nocKnoc/wiki/Dagliga-uppstartsrutiner)
 
 [Flutter Installation](https://github.com/cccarle/nocKnoc/wiki/Flutter-Installation)
