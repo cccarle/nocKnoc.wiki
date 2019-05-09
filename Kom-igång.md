@@ -29,6 +29,10 @@
 
 ## Front-end
 
+Följ guiden för att installera flutter 
+* [Installera Flutter ](https://github.com/cccarle/nocKnoc/wiki/Flutter-Installation/_edit)
+
+
 ### Starta applikationen
 
 1. Öppna Flutterprojektet i Visual Studio Code.
