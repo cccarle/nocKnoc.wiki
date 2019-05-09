@@ -1,5 +1,6 @@
 # Kravspecifikation
 Baskraven som dessa krav härstammar ifrån står inom parates efter kraven.
+[Baskrav](https://github.com/cccarle/nocKnoc/wiki/Vision#baskrav)
 
 ## FUNCTIONALITY 
  * F1.	 Hårdvaran skall ha tillgång till ström. (7)
