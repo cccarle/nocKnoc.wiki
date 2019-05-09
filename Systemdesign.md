@@ -7,13 +7,13 @@
   <tr>
    <td>Språk
    </td>
-   <td>[Dart](https://dart.dev/guides)
+   <td> [Dart](https://dart.dev/guides)
    </td>
   </tr>
   <tr>
    <td>Ramverk
    </td>
-   <td>[Flutter](https://flutter.dev/docs)
+   <td> [Flutter](https://flutter.dev/docs)
    </td>
   </tr>
   <tr>
