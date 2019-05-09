@@ -1,5 +1,3 @@
-Welcome to the nocKnoc wiki!
-
 [Home](https://github.com/cccarle/nocKnoc/wiki)
 
 [Vision](https://github.com/cccarle/nocKnoc/wiki/Vision)
