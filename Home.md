@@ -1,14 +1,8 @@
-[Home](https://github.com/cccarle/nocKnoc/wiki)
-
 [Vision](https://github.com/cccarle/nocKnoc/wiki/Vision)
 
 [Itterationsplan](https://github.com/cccarle/nocKnoc/wiki/Iterationsplan)
 
-
-
 [Projektplan](https://github.com/cccarle/nocKnoc/wiki/Project-Plan)
-
-
 
 [Risklista](https://github.com/cccarle/nocKnoc/wiki/Risklista)
 
