@@ -1,4 +1,3 @@
-# Kom igång
 
 ## Generell rutin
 Arbetsdagen börjas med att alla i organisationen gör en git pull för att hämta den senaste versionen på systemet. I slutet på varje arbetsdag så mergar vi ihop de nya implementationerna och går igenom möjliga konflikter.
