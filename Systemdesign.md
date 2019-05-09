@@ -2,24 +2,30 @@
 
 **Front-end**
 
-
+[hej](www.google.com)
 <table>
   <tr>
    <td>Språk
    </td>
-   <td> [Dart](https://dart.dev/guides)
+   <td> 
+
+[Dart](https://dart.dev/guides)
    </td>
   </tr>
   <tr>
    <td>Ramverk
    </td>
-   <td> [Flutter](https://flutter.dev/docs)
+   <td> 
+
+[Flutter](https://flutter.dev/docs)
    </td>
   </tr>
   <tr>
    <td>State management 
    </td>
-   <td>[Bloc](https://pub.dev/packages/flutter_bloc)
+   <td>
+
+[Bloc](https://pub.dev/packages/flutter_bloc)
    </td>
   </tr>
   <tr>
@@ -50,13 +56,17 @@
   <tr>
    <td>Språk
    </td>
-   <td>[NodeJS](https://nodejs.org/en/docs/)
+   <td>
+
+[NodeJS](https://nodejs.org/en/docs/)
    </td>
   </tr>
   <tr>
    <td>Ramverk
    </td>
-   <td>[Express.js](https://expressjs.com/)
+   <td>
+
+[Express.js](https://expressjs.com/)
    </td>
   </tr>
   <tr>
@@ -68,7 +78,9 @@
   <tr>
    <td>API
    </td>
-   <td>[Slack](https://api.slack.com/)
+   <td>
+
+[Slack](https://api.slack.com/)
    </td>
   </tr>
   <tr>
@@ -80,7 +92,9 @@
   <tr>
    <td>Kodstandard
    </td>
-   <td>Enligt [JavaScript Standard Style](https://standardjs.com/)
+   <td>
+
+Enligt [JavaScript Standard Style](https://standardjs.com/)
    </td>
   </tr>
   <tr>
