@@ -12,6 +12,8 @@ Welcome to the nocKnoc wiki!
 
 [Flutter Installation](https://github.com/cccarle/nocKnoc/wiki/Flutter-Installation)
 
+[Risklista](https://github.com/cccarle/nocKnoc/wiki/Risklista)
+
 ## Test
 
 [Teststrategi](https://github.com/cccarle/nocKnoc/wiki/Test-Strategi)
@@ -31,8 +33,6 @@ Welcome to the nocKnoc wiki!
 [Kravspecifikation](https://github.com/cccarle/nocKnoc/wiki/Kravspecifikation)
 
 [Product Backlog](https://github.com/cccarle/nocKnoc/wiki/Product-Backlog)
-
-[Risklista](https://github.com/cccarle/nocKnoc/wiki/Risklista)
 
 ## Design
 
