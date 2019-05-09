@@ -14,11 +14,11 @@ Indata: URL ”localhost:5000/api/employees”
 
 Utdata: Ett JSON-objekt skall visas i bodyn och ge en statuskod 200.
 
-Varje användarobjekt skall innehålla: id, real_name, images(icon och pic), team(id, name, handle, channels, users)
+Varje användarobjekt skall innehålla: ```javascriptid, real_name, images(icon och pic), team(id, name, handle, channels, users)```
 
 Genomförande:
 1. Starta Postman och välj GET
-2. Skriv in “[http://localhost:5000](http://localhost:5000)/api/employees” i request URL fältet.
+2. Skriv in ```javascript[http://localhost:5000](http://localhost:5000)/api/employees” i request URL fältet```.
 3. Klicka på knappen “Send”
 
 ***
@@ -44,13 +44,13 @@ Utdata: Personen som söks, samt alla i dennes team ska få meddelande i Slack o
 
 Genomförande:
 1. Starta Postman och gör en POST
-2. Skriv in “[http://localhost:5000](http://localhost:5000)/api/notify” i request URL fältet.
-3. Mata in {“userId”: “UHGBX6H96” , “visitor”: “visitor”} i bodyn
+2. Skriv in ```javascript[http://localhost:5000](http://localhost:5000)/api/notify``` i request URL fältet.
+3. Mata in ```javascript{“userId”: “UHGBX6H96” , “visitor”: “visitor”}``` i bodyn
 4. Välj format “raw”
 5. Välj sedan JSON(application/json)
 6. Klicka på knappen “Send”
 7. Verifiera statuskod 200
-8. Verifiera att JSON svaret lyder {“teamNotified”: [teamname]}
+8. Verifiera att JSON svaret lyder ```javascirpt{“teamNotified”: [teamname]}```
 9. Öppna Slack, verifiera att meddelandet har nått rätt kanal
 
 ***
@@ -62,7 +62,7 @@ ID: API3
 Berör krav: 
 
 Förkrav
-*   Servern skall vara igång på “localhost:5000”.
+*   Servern skall vara igång på ```javascriptlocalhost:5000```.
 *   Postman skall vara installerat.
 *   Gör Testfall 2
 *   Notera vilket message.id som visas i terminalen efter Testfall 2 är utfört.
