@@ -327,6 +327,17 @@
    <td colspan="4" >Kommentar: Ej implementerat.
    </td>
   </tr>
+<tr>
+   <td colspan="1" >Godkända tester: 
+   </td>
+ <td colspan="1" >Total: 4/18 
+   </td>
+<td colspan="1" >API: 3/10 
+   </td>
+   </td>
+<td colspan="1" >Klient: 1/8 
+   </td>
+  </tr>
 </table>
 
 ### Exekveringsdatum: 3/5-2019
