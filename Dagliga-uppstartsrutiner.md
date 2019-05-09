@@ -8,7 +8,7 @@ Arbetsdagen börjas med att alla i organisationen gör en git pull för att häm
 ### Starta server
 
 1. Öppna projektet i VSC. Se till att alla paket är installerade genom att skriva ```npm i``` i terminalen.
-2. Skriv npm run server i terminalen.
+2. Skriv ```npm run server``` i terminalen.
 
 
 ### Ngrok-rutiner vid arbete i back-end
