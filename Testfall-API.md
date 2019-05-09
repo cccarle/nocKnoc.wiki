@@ -18,7 +18,7 @@ Varje användarobjekt skall innehålla: ```id, real_name, images(icon och pic), 
 
 Genomförande:
 1. Starta Postman och välj GET
-2. Skriv in ```[http://localhost:5000](http://localhost:5000)/api/employees” i request URL fältet```.
+2. Skriv in ```[http://localhost:5000](http://localhost:5000)/api/employees``` i request URL fältet.
 3. Klicka på knappen “Send”
 
 ***
