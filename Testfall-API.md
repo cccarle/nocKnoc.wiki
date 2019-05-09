@@ -38,7 +38,7 @@ Indata:
 
 URL: ”localhost:5000/api/notify”
 
-Body: {“name”: “testman”, visitor: “visitor”, “channelId”: “CHDBED3DF” }
+Body: ```javascript {“name”: “testman”, visitor: “visitor”, “channelId”: “CHDBED3DF” }```
 
 Utdata: Personen som söks, samt alla i dennes team ska få meddelande i Slack om att någon söker specifik person (med det userId’t som är angett) och få möjlighet att acceptera eller avvisa notifieringen. Meddelandet skickas till teamets slack-kanal.
 
