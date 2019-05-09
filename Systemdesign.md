@@ -56,7 +56,7 @@
   <tr>
    <td>Ramverk
    </td>
-   <td>express.js
+   <td>Express.js
    </td>
   </tr>
   <tr>
