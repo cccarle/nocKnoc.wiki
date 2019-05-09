@@ -14,19 +14,15 @@ Welcome to the nocKnoc wiki!
 
 ## Test
 
+[Teststrategi](https://github.com/cccarle/nocKnoc/wiki/Test-Strategi)
+
 [Systemtest Mall](https://github.com/cccarle/nocKnoc/wiki/Systemtest---Mall)
 
 [Systemtest Utfall](https://github.com/cccarle/nocKnoc/wiki/Systemtest---Utfall)
 
-[Teststrategi](https://github.com/cccarle/nocKnoc/wiki/Test-Strategi)
-
 [Testfall API](https://github.com/cccarle/nocKnoc/wiki/Testfall-API)
 
 [Testfall Klient](https://github.com/cccarle/nocKnoc/wiki/Testfall-Klient)
-
-
-
-
 
 ## Krav & Uppdrag
 
