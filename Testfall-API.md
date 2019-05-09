@@ -14,7 +14,7 @@ Indata: URL ”localhost:5000/api/employees”
 
 Utdata: Ett JSON-objekt skall visas i bodyn och ge en statuskod 200.
 
-Varje användarobjekt skall innehålla: ```javascriptid, real_name, images(icon och pic), team(id, name, handle, channels, users)```
+Varje användarobjekt skall innehålla: ```javascript id, real_name, images(icon och pic), team(id, name, handle, channels, users)```
 
 Genomförande:
 1. Starta Postman och välj GET
