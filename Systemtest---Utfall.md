@@ -340,6 +340,286 @@
   </tr>
 </table>
 
+### Exekveringsdatum: 9/5-2019
+
+
+<table>
+  <tr>
+   <td>ID
+   </td>
+   <td>Namn
+   </td>
+   <td>Utfall 
+   </td>
+   <td>Testare
+   </td>
+  </tr>
+  <tr>
+   <td>API4
+   </td>
+   <td>Hämta alla teams.
+   </td>
+   <td>PASS
+   </td>
+   <td>JC
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: 2129 ms (VPN, ngrok)
+   </td>
+  </tr>
+  <tr>
+   <td>API1
+   </td>
+   <td>Hämta alla slackanvändare.
+   </td>
+   <td>PASS
+   </td>
+   <td>KE
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: team_id finns med i användarobjekten. 1341 ms (VPN, ngrok)
+   </td>
+  </tr>
+  <tr>
+   <td>API2
+   </td>
+   <td>Notifiera person och team
+   </td>
+   <td>PASS
+   </td>
+   <td>DS
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: 708 ms (VPN, ngrok)
+   </td>
+  </tr>
+  <tr>
+   <td>API3
+   </td>
+   <td>Notifiera “fallback-kanal” i Slack
+   </td>
+   <td>FAIL
+   </td>
+   <td>JC
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: Ej implementerat.
+   </td>
+  </tr>
+  <tr>
+   <td>API5
+   </td>
+   <td>Skicka meddelande till client via websocket vid accept-svar.
+   </td>
+   <td>FAIL
+   </td>
+   <td>KE
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: Ej implementerat.
+   </td>
+  </tr>
+  <tr>
+   <td>API6
+   </td>
+   <td>Skicka meddelande vid lågt batteri.
+   </td>
+   <td>FAIL
+   </td>
+   <td>DS
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: Workspace nocKnoc. Meddelandet lyder: undefined, personer blir dock taggade.
+   </td>
+  </tr>
+  <tr>
+   <td>API7
+   </td>
+   <td> Slash-command, lista alla teams.
+   </td>
+   <td>FAIL
+   </td>
+   <td>JC
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: 404 client error.
+   </td>
+  </tr>
+  <tr>
+   <td>API8
+   </td>
+   <td> Slash-command, svartlista ett team.
+   </td>
+   <td>FAIL
+   </td>
+   <td>KE
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: Slash command existerar ej.
+   </td>
+  </tr>
+  <tr>
+   <td>API9
+   </td>
+   <td>Slash-command, lägg till ett team.
+   </td>
+   <td>FAIL
+   </td>
+   <td>DS
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: Slash command existerar ej.
+   </td>
+  </tr>
+  <tr>
+   <td>API10
+   </td>
+   <td>Slash-command, ta bort svartlistat team.
+   </td>
+   <td>FAIL
+   </td>
+   <td>JC
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: Slash command existerar ej.
+   </td>
+  </tr>
+  <tr>
+   <td>KLI1
+   </td>
+   <td>Presentera startskärm.
+   </td>
+   <td>PASS
+   </td>
+   <td>MT
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar:
+   </td>
+  </tr>
+  <tr>
+   <td>KLI2
+   </td>
+   <td>Visa sökruta och lista användare
+   </td>
+   <td>PASS
+   </td>
+   <td>CE
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar:
+   </td>
+  </tr>
+  <tr>
+   <td>KLI3
+   </td>
+   <td>Sök efter en specifik person.
+   </td>
+   <td>PASS
+   </td>
+   <td>MT
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: 
+   </td>
+  </tr>
+  <tr>
+   <td>KLI4
+   </td>
+   <td>Personen är inte tillgänglig.
+   </td>
+   <td>FAIL
+   </td>
+   <td>CE
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: Ej implementerat.
+   </td>
+  </tr>
+  <tr>
+   <td>KLI5
+   </td>
+   <td> Växel.
+   </td>
+   <td>FAIL
+   </td>
+   <td>MT
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: Ej implementerat.
+   </td>
+  </tr>
+  <tr>
+   <td>KLI6
+   </td>
+   <td> Gå till föregående sida.
+   </td>
+   <td>PASS
+   </td>
+   <td>CE
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: 
+   </td>
+  </tr>
+  <tr>
+   <td>KLI7
+   </td>
+   <td> Viloläge.
+   </td>
+   <td>FAIL
+   </td>
+   <td>MT
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: Ej implementerat.
+   </td>
+  </tr>
+  <tr>
+   <td>KLI8
+   </td>
+   <td>  Byta språk på applikationen.
+   </td>
+   <td>FAIL
+   </td>
+   <td>CE
+   </td>
+  </tr>
+  <tr>
+   <td colspan="4" >Kommentar: Ej implementerat.
+   </td>
+  </tr>
+<tr>
+   <td colspan="1" >Godkända tester: 
+   </td>
+ <td colspan="1" >Total: 7/18 
+   </td>
+<td colspan="1" >API: 3/10 
+   </td>
+   </td>
+<td colspan="1" >Klient: 4/8 
+   </td>
+  </tr>
+</table>
+
+
 ### Exekveringsdatum: 3/5-2019
 
 ![unit](https://github.com/cccarle/nocKnoc/blob/master/resources/Sk%C3%A4rmavbild%202019-05-03%20kl.%2011.30.17.png)
