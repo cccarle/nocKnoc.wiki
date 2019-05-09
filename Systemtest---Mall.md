@@ -265,7 +265,14 @@
    </td>
   </tr>
 <tr>
-   <td colspan="2" >Godkända tester: -/18 
+   <td colspan="1" >Godkända tester: 
+   </td>
+ <td colspan="1" >Total: -/18 
+   </td>
+<td colspan="1" >API: -/10 
+   </td>
+   </td>
+<td colspan="1" >Klient: -/8 
    </td>
   </tr>
 </table>
