@@ -345,3 +345,7 @@
 ![unit](https://github.com/cccarle/nocKnoc/blob/master/resources/Sk%C3%A4rmavbild%202019-05-03%20kl.%2011.30.17.png)
 
 ![unit](https://github.com/cccarle/nocKnoc/blob/master/resources/Sk%C3%A4rmavbild%202019-05-03%20kl.%2011.30.44.png)
+
+### Exekveringsdatum: 9/5-2019
+
+![Unit test result](https://github.com/cccarle/nocKnoc/blob/master/resources/Sk%C3%A4rmavbild%202019-05-09%20kl.%2015.16.28.png)
