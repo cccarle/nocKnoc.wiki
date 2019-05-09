@@ -59,7 +59,7 @@ Genomförande:
 
 ID: API3
 
-Berör krav: 
+Berör krav: F3
 
 Förkrav
 *   Servern skall vara igång på ```localhost:5000```.
