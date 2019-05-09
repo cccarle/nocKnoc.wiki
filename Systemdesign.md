@@ -2,7 +2,6 @@
 
 **Front-end**
 
-[hej](www.google.com)
 <table>
   <tr>
    <td>Språk
