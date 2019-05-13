@@ -63,12 +63,12 @@ Gruppen har blivit tilldelade en egen arbetsplats på Meridiums kontor. Vi har k
 För att genomföra projektet kommer vi att behöva inhandla hårdvara i forma av en tablet (surfplatta).
 Surfplattan som kommer att användas är en Samsung Galaxy Tab Active 2.
 Detta ser ut att vara den enda surfplatta som för en rimlig summa erhåller vatten & stöttålighet samt är drivs av Android. 
-Skärmstorlek: 8"
-Processor: Exynos 7870, 1,6Ghz, 8 kärnor
-RAM: 3GB
-Lagring: 16 GB (Stöd för microSDXC)
-IP-klass: IP68
-Medföljande OS: Android 7.1 (Nougat)
+* Skärmstorlek: 8"
+* Processor: Exynos 7870, 1,6Ghz, 8 kärnor
+* RAM: 3GB
+* Lagring: 16 GB (Stöd för microSDXC)
+* IP-klass: IP68
+* Medföljande OS: Android 7.1 (Nougat)
 
 
 
