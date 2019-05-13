@@ -63,6 +63,8 @@ Gruppen har blivit tilldelade en egen arbetsplats på Meridiums kontor. Vi har k
 För att genomföra projektet kommer vi att behöva inhandla hårdvara i forma av en tablet (surfplatta).
 Surfplattan som kommer att användas är en Samsung Galaxy Tab Active 2.
 Detta ser ut att vara den enda surfplatta som för en rimlig summa erhåller vatten & stöttålighet samt är drivs av Android. 
+Skärmstorlek: 8"
+
 
 
 **Ramverk för front-end**
