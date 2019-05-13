@@ -60,7 +60,10 @@ Gruppen har blivit tilldelade en egen arbetsplats på Meridiums kontor. Vi har k
 
 **Resurser för hårdvara**
 
-För att genomföra projektet kommer vi att behöva inhandla hårdvara i forma av en tablet (surfplatta). Detta kommer vara möjligt i och med att vi har fått ett godkännande att äska pengar av Meridium.
+För att genomföra projektet kommer vi att behöva inhandla hårdvara i forma av en tablet (surfplatta).
+Surfplattan som kommer att användas är en Samsung Galaxy Tab Active 2.
+Detta ser ut att vara den enda surfplatta som för en rimlig summa erhåller vatten & stöttålighet samt är drivs av Android. 
+
 
 **Ramverk för front-end**
 
