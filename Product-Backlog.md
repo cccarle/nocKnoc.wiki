@@ -39,6 +39,11 @@ Vårt flöde på product backlog är att den uppgiften som är överst i listan 
 
     * Hantera sparad data i settings.json.
 
+* S10. Bygg cache-funktionalitet för requests mellan server och Slack (P1, R2, F19)
+    * ~~Implementera tidsbegränsad cache för anrop om teams - KLAR~~
+    * ~~Implementera tidsbegränsad cache för anrop om slackanvändare - KLAR~~
+    * ~~Implementera tidsbegränsad cache för anrop om användare i teams - KLAR~~
+
 * S6. Sätta upp ett JSON-objekt som databas, som sparar inställningar(F7, F16).
 * S7. Notifiera i slack när batterinivån är lågt(F12, F2).
 
