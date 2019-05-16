@@ -97,7 +97,7 @@ NN. Skapa route som ger alla anställda som svar(F2, F9).
 
     * Hantera socket disconnect.
 
-* NN. Validera POST från slack
+* NN. Validera POST från slack.
 
 # Klient
 
