@@ -23,6 +23,8 @@ Vårt flöde på product backlog är att den uppgiften som är överst i listan 
 
     * Skicka meddelande till alla kanaler via bot.
 
+    * Implementera Slash-command för att välja vilken kanal som är fallback
+
 
 * S11. ~~Bygg cache-funktionalitet för requests mellan server och Slack (P1, R2, F19)~~
     * ~~Implementera tidsbegränsad cache för anrop om teams - KLAR~~
