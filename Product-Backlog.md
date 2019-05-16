@@ -96,11 +96,7 @@ NN. Skapa route som ger alla anställda som svar(F2, F9).
 
 ### Funktionalitet 
 
-20.Göra applikationen provisorisk fungerande till uppvsiningen
-
-12.Göra en animation för visnings kortet(U2, U5, U4, U7).
-
-8.Lägga till sockets(F9).
+22.Göra klart kontaktkortet med svar från socket.io
 
 19.Göra klart "Vem söker du?" vyn(U2, U7).
 
@@ -149,3 +145,9 @@ NN. Skapa route som ger alla anställda som svar(F2, F9).
 6.Skapa navigering i applikationen mellan vy 1 "Vem är du" och vy 2 "Vem söker du ? 
 
 11.Lägga till en tillbaka-knapp
+
+20.Göra applikationen provisorisk fungerande till uppvsiningen
+
+12.Göra en animation för visnings kortet(U2, U5, U4, U7).
+
+8.Lägga till sockets(F9).
