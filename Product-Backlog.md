@@ -32,19 +32,12 @@ Vårt flöde på product backlog är att den uppgiften som är överst i listan 
 
     * Skicka meddelande till alla kanaler via bot.
 
-* S5. Skapa en administrationsmöjligheter med Slack commands(F11).
-
-    * Lägg till möjlighet att välja vilka teams som ska visas i klienten.
-
-
-    * Hantera sparad data i settings.json.
 
 * S11. ~~Bygg cache-funktionalitet för requests mellan server och Slack (P1, R2, F19)~~
     * ~~Implementera tidsbegränsad cache för anrop om teams - KLAR~~
     * ~~Implementera tidsbegränsad cache för anrop om slackanvändare - KLAR~~
     * ~~Implementera tidsbegränsad cache för anrop om användare i teams - KLAR~~
 
-* S6. Sätta upp ett JSON-objekt som databas, som sparar inställningar(F7, F16).
 * S7. Notifiera i slack när batterinivån är lågt(F12, F2).
 
     * ~~Lägg till route för ta emot infon från klient - KLAR~~
@@ -91,6 +84,15 @@ NN. Skapa route som ger alla anställda som svar(F2, F9).
     NN.1. Hämta alla användare från Slack.
     NN.2. Sortera ut relevant data.
     NN.3. Svara med det sorterade objektet.
+
+* S5. Skapa en administrationsmöjligheter med Slack commands(F11).
+
+    * Lägg till möjlighet att välja vilka teams som ska visas i klienten.
+
+
+    * Hantera sparad data i settings.json.
+
+* S6. Sätta upp ett JSON-objekt som databas, som sparar inställningar(F7, F16).
 
 # Klient
 
