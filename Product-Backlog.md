@@ -6,15 +6,6 @@ Vårt flöde på product backlog är att den uppgiften som är överst i listan 
 
 
 
-* S3. Implementera socket.io för svar till klient(F9, U5).
-
-    * Installera socket.io
-
-
-    * Emit till socket id.
-
-
-    * Hantera socket disconnect.
 
 * S10. Ta hand om fel och returnera felkod till klienten (R2)
     * Skapa catchblock i samtliga apiRoutes
@@ -93,6 +84,16 @@ NN. Skapa route som ger alla anställda som svar(F2, F9).
     * Hantera sparad data i settings.json.
 
 * S6. Sätta upp ett JSON-objekt som databas, som sparar inställningar(F7, F16).
+
+* S3. Implementera socket.io för svar till klient(F9, U5).
+
+    * Installera socket.io
+
+
+    * Emit till socket id.
+
+
+    * Hantera socket disconnect.
 
 # Klient
 
