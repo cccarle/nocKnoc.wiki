@@ -16,18 +16,6 @@ Vårt flöde på product backlog är att den uppgiften som är överst i listan 
 
     * Ta hand om interna kodproblem
 
-* S4. ~~Skicka meddelande till flera kanaler om första teamet inte kan(F4, F3, F6)~~
-
-    * ~~Skicka meddelande till fallbackkanalen via bot~~
-
-    * ~~Implementera Slash-command för att välja vilken kanal som är fallback~~
-
-
-* S11. ~~Bygg cache-funktionalitet för requests mellan server och Slack (P1, R2, F19)~~
-    * ~~Implementera tidsbegränsad cache för anrop om teams - KLAR~~
-    * ~~Implementera tidsbegränsad cache för anrop om slackanvändare - KLAR~~
-    * ~~Implementera tidsbegränsad cache för anrop om användare i teams - KLAR~~
-
 * S7. Notifiera i slack när batterinivån är lågt(F12, F2).
 
     * ~~Lägg till route för ta emot infon från klient - KLAR~~
@@ -45,13 +33,28 @@ Vårt flöde på product backlog är att den uppgiften som är överst i listan 
 
     * Skapa nyckel i .env. Hasha med crypto. 
 
-
     * Skapa middleware i alla routes som kollar klientens API-nyckel
 
 * S9. Skapa möjlighet för admin att skapa/ta bort API-nyckel(F10).
 
 
 ## Avklarade
+
+* S4. ~~Skicka meddelande till flera kanaler om första teamet inte kan(F4, F3, F6)~~
+
+    * ~~Skicka meddelande till fallbackkanalen via bot~~
+
+    * ~~Implementera Slash-command för att välja vilken kanal som är fallback~~
+
+
+* S11. ~~Bygg cache-funktionalitet för requests mellan server och Slack (P1, R2, F19)~~
+    * ~~Implementera tidsbegränsad cache för anrop om teams - KLAR~~
+
+    * ~~Implementera tidsbegränsad cache för anrop om slackanvändare - KLAR~~
+
+    * ~~Implementera tidsbegränsad cache för anrop om användare i teams - KLAR~~
+
+
 * S2. Hantera svar från bot via blocks(U4, U5, F4, F18).
 
     * Skapa route som hanterar svar från Slack. KLAR
