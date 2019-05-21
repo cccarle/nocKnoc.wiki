@@ -82,17 +82,17 @@ NN. Skapa route som ger alla anställda som svar(F2, F9).
 
     * Hantera sparad data i settings.json.
 
-* S6. Sätta upp ett JSON-objekt som databas, som sparar inställningar(F7, F16).
+* S6. ~~Sätta upp ett JSON-objekt som databas, som sparar inställningar(F7, F16).~~
 
-* S3. Implementera socket.io för svar till klient(F9, U5).
+* S3. ~~Implementera socket.io för svar till klient(F9, U5).~~
 
-    * Installera socket.io
-
-
-    * Emit till socket id.
+    * ~~Installera socket.io~~
 
 
-    * Hantera socket disconnect.
+    * ~~Emit till socket id.~~
+
+
+    * ~~Hantera socket disconnect.~~
 
 * NN. Validera POST från slack.
 
