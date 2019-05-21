@@ -103,6 +103,8 @@ NN. Skapa route som ger alla anställda som svar(F2, F9).
 
 ### Funktionalitet 
 
+23.Vyn ska gå tillbaka till startsidan efter lyckad kontakt. 
+
 22.Göra klart kontaktkortet med svar från socket.io
 
 19.Göra klart "Vem söker du?" vyn(U2, U7).
@@ -112,8 +114,6 @@ NN. Skapa route som ger alla anställda som svar(F2, F9).
 10.Visa vilket steg du är på(U1, U7, U2).
 
 12.Lägga till funktionalitet för att byta språk(F14).
-
-13.Skapa en timer för att visa olika vyer(F3).
 
 15.Notifiera server vid lågt batteri(F12).
 
@@ -134,6 +134,8 @@ NN. Skapa route som ger alla anställda som svar(F2, F9).
 
 
 ## Avklarade
+
+13.Skapa en timer för att visa olika vyer(F3).
 
 18."Vem är du" sidan är klar utan funktionalitet
 
