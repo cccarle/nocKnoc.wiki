@@ -39,7 +39,7 @@ Vårt flöde på product backlog är att den uppgiften som är överst i listan 
     * Implementera Slash-commands för att ändra mottagarkanal och personer som ska taggas.
 
 
-    * Spara ändringar i settings.json
+    * ~~Spara ändringar i settings.json~~
 
 * S8. Implementera API-nyckel(F10).
 
