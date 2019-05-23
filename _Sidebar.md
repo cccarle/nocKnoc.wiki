@@ -20,7 +20,7 @@
 * [Bilder User-Interface](https://github.com/cccarle/nocKnoc/wiki/User-Interface-Images)
 * [Systemdesign](https://github.com/cccarle/nocKnoc/wiki/Systemdesign)
 * [Use Cases](https://github.com/cccarle/nocKnoc/wiki/Use-Case)
-* [Hådvara](https://github.com/cccarle/nocKnoc/wiki/H%C3%A5rdvara)
+* [Hårdvara](https://github.com/cccarle/nocKnoc/wiki/H%C3%A5rdvara)
 
 ## Rutiner
 * [Dagliga uppstartsrutiner](https://github.com/cccarle/nocKnoc/wiki/Dagliga-uppstartsrutiner)
