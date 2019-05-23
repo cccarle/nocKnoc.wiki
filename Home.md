@@ -34,6 +34,8 @@
 
 [Use Cases](https://github.com/cccarle/nocKnoc/wiki/Use-Case)
 
+[Hårdvara](https://github.com/cccarle/nocKnoc/wiki/H%C3%A5rdvara)
+
 ## Rutiner
 
 [Dagliga uppstartsrutiner](https://github.com/cccarle/nocKnoc/wiki/Dagliga-uppstartsrutiner)
