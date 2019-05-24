@@ -187,3 +187,6 @@ Vi kommer främst använda oss utav delade dokument i google docs vid dokumentat
 Koden kommer versionshanteras via ett delat Github repo. Där vi har två branches en för server och en för klient. Arbetsdagen börjas med att alla i organisationen gör en git pull för att hämta den senaste versionen på systemet. I slutet på varje arbetsdag så mergar vi ihop de nya implementationerna och går igenom möjliga konflikter.
 
 Det finns guider för att [installera Flutter](https://github.com/cccarle/nocKnoc/wiki/Flutter-Installation), samt [rutiner vid daglig uppstart](https://github.com/cccarle/nocKnoc/wiki/Kom-ig%C3%A5ng).
+
+### Leverans
+Leverans sker på plats i Meridiums lokaler med målet att leverera i slutet på vecka 22 efter slutligt acceptanstest. Vi gör prototypmontering vid dörren under denna vecka tillsammans med projektansvariga från Meridium. Demo av systemet sker i samband med montering och görs inför företaget vid lunch vid produktsättningsdagen. 
