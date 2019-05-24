@@ -4,18 +4,7 @@ Vårt flöde på product backlog är att den uppgiften som är överst i listan 
 
 # Server/API
 
-* S8. Implementera API-nyckel(F10).
-
-    * Skapa nyckel i .env. Hasha med crypto. 
-
-    * Skapa middleware i alla routes som kollar klientens API-nyckel
-
-* S9. Skapa möjlighet för admin att skapa/ta bort API-nyckel(F10).
-
-* S11. Skapa route för "Vet ej vem jag söker"
-    * Lägg till route i routes som tar emot en POST. 
-    * Skicka meddelande till vald fallbackchannel om att "[Typ av besökare] är vid dörren". 
-
+~~* S9. Skapa möjlighet för admin att skapa/ta bort API-nyckel(F10).~~
 
 * S10. Ta hand om fel och returnera felkod till klienten (R2)
     * Skapa catchblock i samtliga apiRoutes
@@ -41,6 +30,16 @@ Vårt flöde på product backlog är att den uppgiften som är överst i listan 
 
 
 ## Avklarade
+
+* S11. Skapa route för "Vet ej vem jag söker"
+    * Lägg till route i routes som tar emot en POST. 
+    * Skicka meddelande till vald fallbackchannel om att "[Typ av besökare] är vid dörren". 
+
+* S8. Implementera API-nyckel(F10).
+
+    * Skapa nyckel i .env. Hasha med crypto. 
+
+    * Skapa middleware i alla routes som kollar klientens API-nyckel
 
 * S4. ~~Skicka meddelande till flera kanaler om första teamet inte kan(F4, F3, F6)~~
 
