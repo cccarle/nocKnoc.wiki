@@ -4,7 +4,7 @@ som dessa krav härstammar ifrån står inom parates efter kraven.
 
 
 ## FUNCTIONALITY 
- * F1.	 Hårdvaran skall ha tillgång till ström. (7)
+ * F1.	 Hårdvaran skall ha tillgång till ström. (7) ✔
 * F2. 	Applikationen ska notifiera anställda via slack. (2, 3)
 * F3.	Får inte besökaren ett svar inom en viss tidsram så kommer notifikationer till en större grupp(Kalmarkanalen).(4,6)
 * F4.	Alla mottagare som blir notifierade ska kunna få valet att acceptera eller neka förfrågan. (2, 5)
