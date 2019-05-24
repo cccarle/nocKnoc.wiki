@@ -106,8 +106,6 @@ NN. Skapa route som ger alla anställda som svar(F2, F9).
 
 24.Visa Växelnummer vid errors/allt utom 200 från API
 
-23.Vyn ska gå tillbaka till startsidan efter lyckad kontakt. 
-
 22.Göra klart kontaktkortet med svar från socket.io
 
 19.Göra klart "Vem söker du?" vyn(U2, U7).
@@ -121,8 +119,6 @@ NN. Skapa route som ger alla anställda som svar(F2, F9).
 15.Notifiera server vid lågt batteri(F12).
 
 16.Vid offline visa växelnummer(F13).
-
-14.Bestämma hur länge kortet med växel numret ska visas(F13).
 
 21.Sorterbar lista
 
@@ -163,3 +159,7 @@ NN. Skapa route som ger alla anställda som svar(F2, F9).
 12.Göra en animation för visnings kortet(U2, U5, U4, U7).
 
 8.Lägga till sockets(F9).
+
+23.Vyn ska gå tillbaka till startsidan efter lyckad kontakt. 
+
+14.Bestämma hur länge kortet med växel numret ska visas(F13).
