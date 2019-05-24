@@ -33,7 +33,7 @@ som dessa krav härstammar ifrån står inom parates efter kraven.
 * U6.	Besökaren ska konfirmera att denne tryckt på rätt mottagare med val om att avbryta (1)
 * U7.	Applikationen på hårdvaran ska följa Meridiums grafiska profil (8)
 * U8.	Besökare ska få feedback på dina klick på under 1 sek (1, 6)
-* U9.	Demo video vid viloläge (1, 6)
+* U9.	Demo video vid viloläge (1, 6) ❌
 
 ## RELIABILITY
 * R1.	Hårdvaran ska vara anpassad för utomhusbruk (ljusstyrka, väder, stöld) (7)
