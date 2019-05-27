@@ -873,7 +873,7 @@
    </td>
    <td> Gå till föregående sida.
    </td>
-   <td>FAIL
+   <td>PASS
    </td>
    <td>JC
    </td>
@@ -988,7 +988,7 @@
 <td colspan="1" >API: 6/11 
    </td>
    </td>
-<td colspan="1" >Klient: 3/13 
+<td colspan="1" >Klient: 4/13 
    </td>
   </tr>
 </table>
