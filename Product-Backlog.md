@@ -28,6 +28,12 @@ Vårt flöde på product backlog är att den uppgiften som är överst i listan 
 
     * ~~Spara ändringar i settings.json~~
 
+* S9. Tagga person som söks (F2, F4, F6, U1, F20).
+
+    * Lägg till @-tag vid notifiering i Slack.
+
+* S8. (BUGG FIX) Om två personer trycker "Accept" tätt inpå, kommer meddelandet att ändras två gånger med de olika användarnamnen(U4, U5, F4, F18).
+
 
 ## Avklarade
 
@@ -116,6 +122,8 @@ NN. Skapa route som ger alla anställda som svar(F2, F9).
 
 7.Skapa olika HTTP anrop beroende på vad användaren identifierar sig som i vy 1 "Vem är du"(F17,F10, U5, U8).
 
+25. Visa tydligare för besökare när person tryckt "Accept". (U1)
+
 10.Visa vilket steg du är på(U1, U7, U2).
 
 12.Lägga till funktionalitet för att byta språk(F14).
@@ -127,6 +135,9 @@ NN. Skapa route som ger alla anställda som svar(F2, F9).
 21.Sorterbar lista
 
 17.Demo video vid viloläge(U9).
+
+26. (BUGG FIX) Bugg vid överdrivet tryckande på listan av anställda.
+   * Fel bakgrund.
 
 
 ### Testning
@@ -167,3 +178,5 @@ NN. Skapa route som ger alla anställda som svar(F2, F9).
 23.Vyn ska gå tillbaka till startsidan efter lyckad kontakt. 
 
 14.Bestämma hur länge kortet med växel numret ska visas(F13).
+
+27.Gif/emoji möjligheter skall begränsas på tangentbordet(U2, R2).
