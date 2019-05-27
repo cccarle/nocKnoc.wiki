@@ -6,11 +6,11 @@ som dessa krav härstammar ifrån står inom parates efter kraven.
 ## FUNCTIONALITY 
  * F1.	 Hårdvaran skall ha tillgång till ström. (7) ✔
 * F2. 	Applikationen ska notifiera anställda via slack. (2, 3) ✔
-* F3.	Får inte besökaren ett svar inom en viss tidsram så kommer notifikationer till en större grupp(Kalmarkanalen).(4,6) ✔
-* F4.	Alla mottagare som blir notifierade ska kunna få valet att acceptera eller neka förfrågan. (2, 5)
+* F3.	Får inte besökaren ett svar inom en viss tidsram så kommer notifikationer till en större grupp.(4,6) ✔
+* F4.	Alla mottagare som blir notifierade ska kunna få valet att acceptera förfrågan. (2, 5) ✔
 * F5.	Har inte applikationen tillgång till wifi, hänvisa till växeln (utan felmeddelande). (1)
 * F6.	Notifikation ska i första hand gå ut till mottagarens team, i andra hand alla anställda. (2, 4, 6) ✔
-* F7.	Kund ska kunna administrera applikationen. (lägga till/ta bort team, ge roller till anställda) (2, 6) ✔
+* F7.	Kund ska kunna administrera applikationen. (lägga till/ta bort team, välja fallback-kanal) (2, 6) ✔
 * F8.	Ingen känslig information ska finnas tillgänglig på surfplattan. (9) ✔
 * F9.	API ska svara front-end applikationen med JSON-objekt. (3, 4, 5) ✔
 * F10.	API’et ska använda sig utav API nyckel för säkerehet.(9) ✔
