@@ -126,7 +126,7 @@ Genomförande:
 2. Ett “block” skall visas med en knapp med texted “Accept”.
 3. Klicka på “Accept”.
 4. Klienten skall presentera med att “användare x” är påväg att öppna.
-5. Kontrollera att svaret i postman har med en länk till person profilbild på Slack.
+5. Kontrollera att svaret i postman har med en länk till profilbild på Slack.
 
 ***
 
