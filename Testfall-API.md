@@ -257,3 +257,28 @@ Genomförande:
 4. Kontrollera att meddelandet gått vidare till nyss vald Fallback-channel
 
 ***
+### Testfall 11 - API-nyckel.
+
+ID: API11
+
+Berör krav: F10
+
+Förkrav:
+*   Slack skall vara öppnat.
+*   Postman skall vara installerat
+*   Servern skall vara igång. 
+*   Middleware för att kontrollera API-nyckel skall vara aktivt
+
+Indata: 
+/notify
+/employees
+/teams
+/deviceinfo
+
+Genomförande:
+1. Öppna Postman. 
+2. Gör en get/post på varje URL specificerade under "Indata"
+3. Kontrollera att samtliga requests svarar med statuskod 403.
+
+***
+
