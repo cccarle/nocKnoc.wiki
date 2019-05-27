@@ -23,6 +23,7 @@ som dessa krav härstammar ifrån står inom parates efter kraven.
 * F17.  Vid val av "anställd" som besökare, ska det visas en lista med teams (1, 2, 3)
 * F18. Inkommande requests skall valideras att de kommer ifrån Slack/klient (9) ✔
 * F19. API'et ska kunna kommunicera med Slacks API utan att gå över deras max-request. ✔
+* F20. Perosn som söks skall taggas i meddelandet som notifierar om detta i Slack.
 
 ## USABILITY
 * U1.	Systemet ska underlätta för både besökare och anställda (1, 2, 6) 
