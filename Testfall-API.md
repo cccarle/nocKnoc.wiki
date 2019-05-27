@@ -53,7 +53,7 @@ Genomförande:
 5. Välj sedan JSON(application/json).
 6. Klicka på knappen “Send”.
 7. Verifiera statuskod 200.
-8. Öppna Slack, verifiera att meddelandet har nått rätt kanal.
+8. Öppna Slack, verifiera att meddelandet har nått rätt kanal och att personen är taggad.
 9. Tryck "Accept". Verifiera att meddelandet byter text till att "[Ditt användarnamn] är på väg att öppna". Kontroller att detta meddelande försvinner efter 5 sekunder. 
 
 ***
@@ -123,9 +123,10 @@ Utdata: Klienten skall presentera att en person är påväg.
 
 Genomförande:
 1. Öppna slack, gå in på kanalen från testfall 2.
-2. Ett “block” skall visas med två alternativ “Accept” och “Decline”.
-3. Klicka på alternativet “Accept”.
-4. Klienten skall presentera att “användare x” är påväg.
+2. Ett “block” skall visas med en knapp med texted “Accept”.
+3. Klicka på “Accept”.
+4. Klienten skall presentera med att “användare x” är påväg att öppna.
+5. Kontrollera att svaret i postman har med en länk till en bild.
 
 ***
 
