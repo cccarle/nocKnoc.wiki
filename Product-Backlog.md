@@ -33,7 +33,7 @@ Vårt flöde på product backlog är att den uppgiften som är överst i listan 
 
 ## Avklarade
 
-* S9. ~~Tagga person som söks (F2, F4, F6, U1, F20).~~
+* S12. ~~Tagga person som söks (F2, F4, F6, U1, F20).~~
 
     * ~~Lägg till @-tag vid notifiering i Slack.~~
 
