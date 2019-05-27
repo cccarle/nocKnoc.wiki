@@ -270,10 +270,10 @@ Förkrav:
 *   Middleware för att kontrollera API-nyckel skall vara aktivt
 
 Indata: 
-/notify
-/employees
-/teams
-/deviceinfo
+loclahost:5000/api/notify
+loclahost:5000/api/employees
+loclahost:5000/api/teams
+loclahost:5000/api/deviceinfo
 
 Genomförande:
 1. Öppna Postman. 
