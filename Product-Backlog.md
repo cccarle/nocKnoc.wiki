@@ -78,8 +78,6 @@ Vårt flöde på product backlog är att den uppgiften som är överst i listan 
 
     * Skapa routes som tar emot en förfrågan om person att söka.
 
-* Tagga personen i meddelandet.
-
     * Skicka meddelande till den personens team via bot.
 
 NN. Skapa en bot för interaktion med Slack(F2, F3, F4, F6, F12). <br>
