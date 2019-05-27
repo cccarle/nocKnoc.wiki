@@ -1,6 +1,7 @@
 ## Testfall API
 
 OBS: Notera millisekunder samt slack workspace i kommentarsfältet för varje API-test
+Se till att middleware som kontrollerar att requesten kommer från rätt klient inte är aktivt under testning med Postman om ej annat anges.
 
 ### Testfall 1  - Hämta alla Slackanvändare.
 
@@ -66,25 +67,19 @@ Berör krav: F3
 Förkrav
 *   Servern skall vara igång på ```localhost:5000```.
 *   Postman skall vara installerat.
-*   Gör Testfall 2
-*   Notera vilket message.id som visas i terminalen efter Testfall 2 är utfört.
+*   Gör Testfall 2 fram till och med steg 8.
 
-Indata: URL ```localhost:5000/notifyall```
-
-Utdata: Kalmarkanalen ska få meddelande i Slack om att någon söker specifik person och alla i kanalen får möjlighet att acceptera eller avvisa notifieringen. .
+Indata:
+Utdata: Vald fallback-kanal ska få meddelande i Slack om att någon söker specifik person och alla i kanalen får möjlighet att acceptera eller avvisa notifieringen. .
 
 Genomförande:
-1. Starta Postman och gör en POST
-2. Skriv in ```[http://localhost:5000](http://localhost:5000)/api/notifyall``` i request URL fältet.
-3. Mata in ```{“userId”: “UHGBX6H96”, “messageId”: “[message.id]”}``` i bodyn
-4. Välj format “raw”
-5. Välj sedan JSON(application/json)
-6. Klicka på knappen “Send”
-7. Verifiera statuskod 200
-8. Verifiera att JSON svaret lyder ```{“channelNotified”: kalmarkanalen}```
-9. Öppna Slack, verifiera att meddelandet har nått rätt kanal
-10. Kontrollera att meddelandet som skickades till Slack i Testfall 2 är borttaget
-
+1. Vänta 30 sekunder efter att meddelnadet kommit till teamets kanal.
+2. Kontrollera att meddelandet ändras till "Förfrågan har gått ut till kanal [fallback-channel]"
+3. Kontrollera att det meddelandet försvinner efter 5 sekunder.
+4. Kontrollera att meddelandet gåt ut till den fallback-kanal som angetts.
+5. Tryck "Accept" på meddelandet i fallback-kanalen.
+6. Kontrollera att meddelandet ändras till "[Ditt användarnamn] är på väg att öppna"
+7. Kontrollera att det meddelandet försvinner efter 5 sekunder.
 ***
 
 ### Testfall 4 - Hämta alla teams.
