@@ -42,18 +42,18 @@ URL: ”localhost:5000/api/notify”
 
 Body: ```{“name”: “testman”, visitor: “visitor”, “channelId”: “CHDBED3DF” }```
 
-Utdata: Personen som söks, samt alla i dennes team ska få meddelande i Slack om att någon söker specifik person (med det userId’t som är angett) och få möjlighet att acceptera eller avvisa notifieringen. Meddelandet skickas till teamets slack-kanal.
+Utdata: Personen som söks, samt alla i dennes team ska få meddelande i Slack om att någon söker specifik person (med det userId’t som är angett) och få möjlighet att acceptera notifieringen. Meddelandet skickas till teamets slack-kanal.
 
 Genomförande:
-1. Starta Postman och gör en POST
+1. Starta Postman och gör en POST.
 2. Skriv in ```[http://localhost:5000](http://localhost:5000)/api/notify``` i request URL fältet.
-3. Mata in ```{“userId”: “UHGBX6H96” , “visitor”: “visitor”}``` i bodyn
-4. Välj format “raw”
-5. Välj sedan JSON(application/json)
-6. Klicka på knappen “Send”
-7. Verifiera statuskod 200
-8. Verifiera att JSON svaret lyder ```{“teamNotified”: [teamname]}```
-9. Öppna Slack, verifiera att meddelandet har nått rätt kanal
+3. Mata in ```{“userId”: “UHGBX6H96” , “visitor”: “visitor”, “channelId”: “CHDBED3DF”}``` i bodyn.
+4. Välj format “raw”.
+5. Välj sedan JSON(application/json).
+6. Klicka på knappen “Send”.
+7. Verifiera statuskod 200.
+8. Öppna Slack, verifiera att meddelandet har nått rätt kanal.
+9. Tryck "Accept". Verifiera att meddelandet byter text till att "[Ditt användarnamn] är på väg att öppna". Kontroller att detta meddelande försvinner efter 5 sekunder. 
 
 ***
 
@@ -162,7 +162,7 @@ Genomförande:
 ***
 
 
-### Testfall 7 - Slash-command, lista alla teams.
+### Testfall 7 - Slash-command /settings.
 
 ID: API7
 
@@ -172,19 +172,19 @@ Förkrav:
 *   Slack skall vara öppnat.
 *   Servern skall vara igång. 
 
-Indata: /teams
+Indata: /settings
 
-Utdata: I Slack kommer alla aktiva teams att listas.
+Utdata: Meddelande från bot som get möjlighet att visa/gömma teams samt ändra "fallback"-kanal.
 
 Genomförande:
-1. Öppna slack och gå in på kanalen “everyone”.
-2. Skriv /teams i textfältet, och tryck på “Enter-tangenten”.
-3. En lista med alla aktiva och svartlistade teams kommer att presenteras. 
+1. Öppna slack och gå in i kanalen "nocKnoc" .
+2. Skriv /settings i textfältet, och tryck på “Enter-tangenten”.
+3. En lista med alla aktiva och svartlistade teams kommer att presenteras tillsmans med knappar som ger möjlighet att lägga till eller ta bort teams. Dessutom kommer en drop-down meny ge mojlighet att välja "fallback-channel"
 
 ***
 
 
-### Testfall 8 - Slash-command, svartlista ett team.
+### Testfall 8 - Slash-command, Göm ett team.
 
 ID: API8
 
@@ -192,23 +192,26 @@ Berör krav: F11
 
 Förkrav:
 *   Slack skall vara öppnat.
+*   Postman skall vara installerat
 *   Servern skall vara igång. 
+*   Utför testfal API7
+*   Öppna settings.json i VSC.
 
-Indata: ```/blacklist “#123```
+Indata:
 
-Utdata: Skall presenteras att teamet har blivit svartlistat. Teamet skall försvinna från “active teams”.
+Utdata: Knappen för att gömma team skall ändra text till "Visa team". Det valda teamet's ID skall läggas till i settings.json under "blacklistedTeams". Inga objekt med anställda från detta team skall skickas till klient.
 
 Genomförande:
-1. Öppna slack och gå in på kanalen “everyone”.
-2. Skriv ```/blacklist “#123``` i textfältet, och tryck på “Enter-tangenten”.
-3. Meddelandet “#123” is now added in the blacklist kommer att presenteras.
-4. Fortsätt från testfall 7 steg 2.
-5. “#123” skall listas under “blacklist teams”.
+1. Välj ett team som inte är gömt, tryck på knappen "Göm team" för det teamet.
+2. Kontrollera att teamets ID har lagts till i settings.json under "blacklistedTeams".
+3. Kontroller att det står "Visa team" i knappen du nyss tryckt på.
+4. Öppna Postman. Hämta alla användare. (Se test API1)
+5. Kontrollera att inget objekt med användare från det nyss gömda teamet är med i svaret från APIet.
 
 ***
 
 
-### Testfall 9 - Slash-command, lägg till ett team.
+### Testfall 9 - Slash-command, Visa ett team.
 
 ID: API9
 
@@ -216,23 +219,26 @@ Berör krav: F11
 
 Förkrav:
 *   Slack skall vara öppnat.
+*   Postman skall vara installerat
 *   Servern skall vara igång. 
+*   Utför testfal API7
+*   Öppna settings.json i VSC.
 
-Indata: /addTeam test
+Indata:
 
-Utdata: Skall presenteras att teamet är tillagt.
+Utdata: Knappen för att visa team skall ändra text till "Göm team". Det valda teamet's ID skall tas bort från settings.json under "blacklistedTeams". Objekt med anställda från detta team skall skickas till klient.
 
 Genomförande:
-1. Öppna slack och gå in på kanalen “everyone”.
-2. Skriv ```/addTeam “#test``` i textfältet, och tryck på “Enter-tangenten”.
-3. Meddelandet “#test is now added in active teams” kommer att presenteras.
-4. Fortsätt från testfall 7 steg 2.
-5. “#test” skall listas under active teams.
+1. Välj ett team som är gömt, tryck på knappen "Visa team" för det teamet.
+2. Kontrollera att teamets ID har tagits bort ifrån settings.json under "blacklistedTeams".
+3. Kontroller att det står "Göm team" i knappen du nyss tryckt på.
+4. Öppna Postman. Hämta alla användare. (Se test API1)
+5. Kontrollera att objekt med användare från det nyss visade teamet är med i svaret från APIet.
 
 ***
 
 
-### Testfall 10 - Slash-command, ta bort svartlistat team.
+### Testfall 10 - Slash-command, Fallback-channel.
 
 ID: API10
 
@@ -240,17 +246,19 @@ Berör krav: F11
 
 Förkrav:
 *   Slack skall vara öppnat.
+*   Postman skall vara installerat
 *   Servern skall vara igång. 
+*   Utför testfal API7
+*   Öppna settings.json i VSC.
 
-Indata: ```/blacklist remove #test```
+Indata: 
 
-Utdata: Skall presentera “#test is now removed from blacklist”.
+Utdata: Drop-down listan skall visa den nyss valda kanalen. Den valda kanalens ID skall skrivas till settings.json under "fallbackChannel". Det tidiagare fallback-channel-ID't skall försvinna från "fallbackChannel". Notifiering om att någon är vid dörren skall visas i vald fallback-channel om ingen i det sökta teamet har svarat på 30 sekunder. 
 
 Genomförande:
-1. Öppna slack och gå in på kanalen “everyone”.
-2. Skriv ```/blacklist remove``` “#test” i textfältet, och tryck på “Enter-tangenten”.
-3. Meddelandet “#123 is now removed from blacklist” kommer att presenteras.
-4. Fortsätt från testfall 7 steg 2.
-5. “#test” skall listas under active teams.
+1. Välj ett annat team än det förvalda i drop-down listan.
+2. Kontrollera att ID't under "fallbackCHannel" har bytts ut till det valda teamets ID. 
+3. Öppna Postman, gör test API3
+4. Kontrollera att meddelandet gått vidare till nyss vald Fallback-channel
 
 ***
