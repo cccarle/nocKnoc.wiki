@@ -28,14 +28,14 @@ Vårt flöde på product backlog är att den uppgiften som är överst i listan 
 
     * ~~Spara ändringar i settings.json~~
 
-* S9. Tagga person som söks (F2, F4, F6, U1, F20).
-
-    * Lägg till @-tag vid notifiering i Slack.
-
 * S8. (BUGG FIX) Om två personer trycker "Accept" tätt inpå, kommer meddelandet att ändras två gånger med de olika användarnamnen(U4, U5, F4, F18).
 
 
 ## Avklarade
+
+* S9. ~~Tagga person som söks (F2, F4, F6, U1, F20).~~
+
+    * ~~Lägg till @-tag vid notifiering i Slack.~~
 
 * S11. Skapa route för "Vet ej vem jag söker"
     * Lägg till route i routes som tar emot en POST. 
