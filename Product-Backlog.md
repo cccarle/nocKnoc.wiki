@@ -44,6 +44,10 @@ Vårt flöde på product backlog är att den uppgiften som är överst i listan 
 * S4. ~~Skicka meddelande till flera kanaler om första teamet inte kan(F4, F3, F6)~~
 
     * ~~Skicka meddelande till fallbackkanalen via bot~~
+    
+    * ~~Kontrollera att meddelandet i teamets kanal ändras och försvinner efter 5 sek~~
+    
+    * ~~Kontrollera att meddelandet i fallback kanalen ändras och försvinner efter 5 sek efter Accept~~
 
     * ~~Implementera Slash-command för att välja vilken kanal som är fallback~~
 
