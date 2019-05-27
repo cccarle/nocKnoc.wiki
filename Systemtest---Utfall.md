@@ -980,6 +980,17 @@
    <td colspan="4" >Kommentar: Ej implementerat
    </td>
   </tr>
+<tr>
+   <td colspan="1" >Godkända tester: 
+   </td>
+ <td colspan="1" >Total: 9/24 
+   </td>
+<td colspan="1" >API: 6/11 
+   </td>
+   </td>
+<td colspan="1" >Klient: 3/13 
+   </td>
+  </tr>
 </table>
 
 
@@ -1318,6 +1329,17 @@
   </tr>
   <tr>
    <td colspan="4" >Kommentar: Ej implementerat
+   </td>
+  </tr>
+<tr>
+   <td colspan="1" >Godkända tester: 
+   </td>
+ <td colspan="1" >Total: 17/24 
+   </td>
+<td colspan="1" >API: 11/11 
+   </td>
+   </td>
+<td colspan="1" >Klient: 6/13 
    </td>
   </tr>
 </table>
