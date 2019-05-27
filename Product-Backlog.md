@@ -107,6 +107,8 @@ NN. Skapa route som ger alla anställda som svar(F2, F9).
 
     * ~~Hantera socket disconnect.~~
 
+    * ~~Svara till klient med namn och bild på den som ska öppna~~
+
 * NN. Validera POST från slack.
 
 # Klient
