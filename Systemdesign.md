@@ -112,11 +112,11 @@ Enligt [JavaScript Standard Style](https://standardjs.com/)
   <tr>
    <td>Text Editor
    </td>
-   <td>Google Docs
+   <td>Github Wiki
    </td>
   </tr>
   <tr>
-   <td>Delning
+   <td>Kalkylark
    </td>
    <td>Google Drive
    </td>
