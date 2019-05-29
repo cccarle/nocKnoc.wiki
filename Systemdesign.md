@@ -36,7 +36,7 @@
   <tr>
    <td>Kod editor
    </td>
-   <td>Visual Studio(live share)
+   <td>Visual Studio Code(live share)
    </td>
   </tr>
   <tr>
@@ -85,7 +85,7 @@
   <tr>
    <td>Kod editor
    </td>
-   <td>Visual Studio (live share)
+   <td>Visual Studio Code(live share)
    </td>
   </tr>
   <tr>
