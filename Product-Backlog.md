@@ -119,12 +119,6 @@ NN. Skapa route som ger alla anställda som svar(F2, F9).
 
 22.Göra klart kontaktkortet med svar från socket.io
 
-19.Göra klart "Vem söker du?" vyn(U2, U7).
-
-7.Skapa olika HTTP anrop beroende på vad användaren identifierar sig som i vy 1 "Vem är du"(F17,F10, U5, U8).
-
-25. Visa tydligare för besökare när person tryckt "Accept". (U1)
-
 10.Visa vilket steg du är på(U1, U7, U2).
 
 12.Lägga till funktionalitet för att byta språk(F14).
@@ -181,3 +175,9 @@ NN. Skapa route som ger alla anställda som svar(F2, F9).
 14.Bestämma hur länge kortet med växel numret ska visas(F13).
 
 27.Gif/emoji möjligheter skall begränsas på tangentbordet(U2, R2).
+
+19.Göra klart "Vem söker du?" vyn(U2, U7).
+
+7.Skapa olika HTTP anrop beroende på vad användaren identifierar sig som i vy 1 "Vem är du"(F17,F10, U5, U8).
+
+25. Visa tydligare för besökare när person tryckt "Accept". (U1)
