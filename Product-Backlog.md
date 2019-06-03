@@ -129,6 +129,8 @@ NN. Skapa route som ger alla anställda som svar(F2, F9).
 
 17.Demo video vid viloläge(U9).
 
+27.Vid visning av errorsida står texten "jag vet inte vem jag söker" fortfarande kvar. Behöver tas bort.
+
 ## Avklarade
 
 13.Skapa en timer för att visa olika vyer(F3).
