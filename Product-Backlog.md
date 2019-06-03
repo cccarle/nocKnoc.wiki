@@ -119,7 +119,7 @@ NN. Skapa route som ger alla anställda som svar(F2, F9).
 
 10.Visa vilket steg du är på(U1, U7, U2).
 
-12.Lägga till funktionalitet för att byta språk(F14).
+12.Lägga till funktionalitet för att byta språk(F14). [UI för att byta språk färdig, finns i Navbar. Funktionalitet ej implementerat]
 
 15.Notifiera server vid lågt batteri(F12).
 
