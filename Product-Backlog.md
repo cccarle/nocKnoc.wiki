@@ -129,13 +129,6 @@ NN. Skapa route som ger alla anställda som svar(F2, F9).
 
 17.Demo video vid viloläge(U9).
 
-### Testning
-
-1. Lära oss testing i "Flutter" 
-2. implementera tester kontinuerligt medan vi kodar
-3. Testa olika respons beroende på vilken knapp som trycks på i första vyn "Vem söker du?" 
-
-
 ## Avklarade
 
 13.Skapa en timer för att visa olika vyer(F3).
