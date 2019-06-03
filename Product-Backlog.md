@@ -115,7 +115,7 @@ NN. Skapa route som ger alla anställda som svar(F2, F9).
 
 ### Funktionalitet 
 
-24.Visa Växelnummer vid errors/allt utom 200 från API
+24.Visa Växelnummer vid errors/allt utom 200 från API [visar växel vid fel av server när användare hämtas]
 
 10.Visa vilket steg du är på(U1, U7, U2).
 
