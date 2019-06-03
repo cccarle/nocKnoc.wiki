@@ -117,8 +117,6 @@ NN. Skapa route som ger alla anställda som svar(F2, F9).
 
 24.Visa Växelnummer vid errors/allt utom 200 från API
 
-22.Göra klart kontaktkortet med svar från socket.io
-
 10.Visa vilket steg du är på(U1, U7, U2).
 
 12.Lägga till funktionalitet för att byta språk(F14).
@@ -130,10 +128,6 @@ NN. Skapa route som ger alla anställda som svar(F2, F9).
 21.Sorterbar lista
 
 17.Demo video vid viloläge(U9).
-
-26. (BUGG FIX) Bugg vid överdrivet tryckande på listan av anställda.
-   * Fel bakgrund.
-
 
 ### Testning
 
@@ -181,3 +175,8 @@ NN. Skapa route som ger alla anställda som svar(F2, F9).
 7.Skapa olika HTTP anrop beroende på vad användaren identifierar sig som i vy 1 "Vem är du"(F17,F10, U5, U8).
 
 25. Visa tydligare för besökare när person tryckt "Accept". (U1)
+
+22.Göra klart kontaktkortet med svar från socket.io
+
+26. (BUGG FIX) Bugg vid överdrivet tryckande på listan av anställda.
+   * Fel bakgrund.
