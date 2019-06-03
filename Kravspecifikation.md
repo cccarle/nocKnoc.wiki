@@ -16,7 +16,7 @@ som dessa krav härstammar ifrån står inom parates efter kraven.
 * F10.	API’et ska använda sig utav API nyckel för säkerehet.(9) ✔
 * F11. 	Administrering utav systemet ska ske via Slack “Slash commands” (1) ✔
 * F12.	Klienten ska meddelada server vid lågt batteri på enheten, meddelande ska skickas ut till anställda om detta. (1,2)
-* F13. 	I sista and, om ingen accepterar att öppna, skall ett nummer till växeln presenteras på klienten (1, 6)
+* F13. 	I sista and, om ingen accepterar att öppna, skall ett nummer till växeln presenteras på klienten (1, 6) ✔
 * F14.	Möjlighet att byta språk på klienten mellan svenska/engelska (1) ❌
 * F15.	Skärmsläckare skall visas när klienten varit inaktiv i 1 min (7) ❌
 * F16.	JSON-objekt som databas (9) ✔
