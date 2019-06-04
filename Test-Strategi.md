@@ -170,17 +170,18 @@ Detta är verktygen vi kommer att använda oss utav under testningen.
 
 
 
-1. Usability testing
-2. Compatibility testing
-3. Unit testing
-4. Security testing
+1. Manuella tester.
+2. Unit testing.
+3. Usability testing.
+4. Compatibility testing.
+5. Security testing.
 
 
 ### Strategi
 
 Vår ambition med den automatiska testningen är att merparten av den implementerade koden ska testas vid varje uppstart utav applikationen. Huvudfokus med den automatiska testningen är att försöka säkerställa att applikationen är buggfri och hanterar fel på korrekt sätt. 
 
-De manuella testerna sker löpande varje vecka och kommer vara huvudfokus när det kommer till testning då Usability-testing är vår högst prioriterade testnivå.
+De manuella testerna sker löpande varje vecka och kommer vara huvudfokus när det kommer till testning. Testningen på systemets API kommer primärt ske via postman samt explorativ testning på systemets API när klienten körs. Klienten kommer att testas via en emulator som Android studio kör samt på hårdvaran. 
 
 Den eller de som implementerar en modul/funktionalitet/krav skall också skriva tester till dessa. 
 
