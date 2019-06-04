@@ -10,11 +10,11 @@ Börja med att skapa en ny app (https://api.slack.com/apps)
 ## Slash-commands:
 1. Skapa ny “/settings” (eller valfritt command)
 * URL: [URL]/api/settings
-* Description: “Administrera nocKnoc”
+* Description: “Administrera nocKnoc” (eller valfri beskrivning)
 
  2. Skapa ny “/fallback” (eller valfritt command)
 * URL: [URL]/api/fallback
-* Description: “Ange channel-id för fallback-kanal.”
+* Description: “Ange channel-id för fallback-kanal.” (eller valfri beskrivning)
 
 ## Bots:
 Displayname: nocKnoc (valfritt namn) <br />
