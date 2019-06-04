@@ -180,7 +180,7 @@ Detta är verktygen vi kommer att använda oss utav under testningen.
 
 Vår ambition med den automatiska testningen är att merparten av den implementerade koden ska testas vid varje uppstart utav applikationen. Huvudfokus med den automatiska testningen är att försöka säkerställa att applikationen är buggfri och hanterar fel på korrekt sätt. 
 
-De manuella testerna sker löpande varje vecka och kommer vara huvudfokus när det kommer till testning då Usability-testing är vår högst prioriterade testnivå. Vi kommer även att försöka få personer som ej är med i utvecklingen utav applikationen att utföra användartester för att säkerställa användarvänligheten och hitta eventuella gömda buggar.
+De manuella testerna sker löpande varje vecka och kommer vara huvudfokus när det kommer till testning då Usability-testing är vår högst prioriterade testnivå.
 
 Den eller de som implementerar en modul/funktionalitet/krav skall också skriva tester till dessa. 
 
