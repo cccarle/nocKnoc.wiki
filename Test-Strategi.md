@@ -190,4 +190,4 @@ Systemtest kommer att exekveras i slutet av varje iteration. Utfallen av testern
 
 Testerna vara tydligt knutna till kravspecifikationen. 
 
-Eventuella buggar hanteras genom issues i Github. Den som upptäcker buggen ansvarar för att en issue skapas. 
+Eventuella buggar som upptäcks skall implementeras i product backlog.
