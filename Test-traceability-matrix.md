@@ -55,6 +55,8 @@
    </td>
    <td><strong>F11</strong>
    </td>
+   <td><strong>F10</strong>
+   </td>
   </tr>
   <tr>
    <td>API1
@@ -90,6 +92,8 @@
    <td>
    </td>
    <td><strong>X</strong>
+   </td>
+   <td>
    </td>
    <td>
    </td>
@@ -147,6 +151,8 @@
    </td>
    <td>
    </td>
+   <td>
+   </td>
   </tr>
   <tr>
    <td>API3
@@ -193,6 +199,8 @@
    </td>
    <td>
    </td>
+   <td>
+   </td>
   </tr>
   <tr>
    <td>API4
@@ -228,6 +236,8 @@
    <td>
    </td>
    <td><strong>X</strong>
+   </td>
+   <td>
    </td>
    <td>
    </td>
@@ -285,6 +295,8 @@
    </td>
    <td>
    </td>
+   <td>
+   </td>
   </tr>
   <tr>
    <td>API6
@@ -328,6 +340,8 @@
    <td>
    </td>
    <td><strong>X</strong>
+   </td>
+   <td>
    </td>
    <td>
    </td>
@@ -377,6 +391,8 @@
    </td>
    <td><strong>X</strong>
    </td>
+   <td>
+   </td>
   </tr>
   <tr>
    <td>API8
@@ -422,6 +438,8 @@
    <td>
    </td>
    <td><strong>X</strong>
+   </td>
+   <td>
    </td>
   </tr>
   <tr>
@@ -469,6 +487,8 @@
    </td>
    <td><strong>X</strong>
    </td>
+   <td>
+   </td>
   </tr>
   <tr>
    <td>API10
@@ -515,20 +535,14 @@
    </td>
    <td><strong>X</strong>
    </td>
+   <td>
+   </td>
   </tr>
   <tr>
    <td>API11
    </td>
    <td>
    </td>
-   <td><strong>X</strong>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td><strong>X</strong>
-   </td>
    <td>
    </td>
    <td>
@@ -540,12 +554,6 @@
    <td>
    </td>
    <td>
-   </td>
-   <td><strong>X</strong>
-   </td>
-   <td><strong>X</strong>
-   </td>
-   <td><strong>X</strong>
    </td>
    <td>
    </td>
@@ -561,19 +569,7 @@
    </td>
    <td>
    </td>
-  </tr>
-  <tr>
-   <td>API12
-   </td>
-   <td><strong>X</strong>
-   </td>
-   <td><strong>X</strong>
-   </td>
    <td>
-   </td>
-   <td>
-   </td>
-   <td><strong>X</strong>
    </td>
    <td>
    </td>
@@ -588,70 +584,6 @@
    <td>
    </td>
    <td><strong>X</strong>
-   </td>
-   <td><strong>X</strong>
-   </td>
-   <td><strong>X</strong>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>API13
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
    </td>
   </tr>
   <tr>
@@ -662,6 +594,8 @@
    <td><strong>X</strong>
    </td>
    <td><strong>X</strong>
+   </td>
+   <td>
    </td>
    <td>
    </td>
@@ -745,6 +679,8 @@
    </td>
    <td>
    </td>
+   <td>
+   </td>
   </tr>
   <tr>
    <td>KLI3
@@ -791,50 +727,6 @@
    </td>
    <td>
    </td>
-  </tr>
-  <tr>
-   <td>KLI4
-   </td>
-   <td><strong>X</strong>
-   </td>
-   <td><strong>X</strong>
-   </td>
-   <td>
-   </td>
-   <td><strong>X</strong>
-   </td>
-   <td><strong>X</strong>
-   </td>
-   <td><strong>X</strong>
-   </td>
-   <td>
-   </td>
-   <td><strong>X</strong>
-   </td>
-   <td><strong>X</strong>
-   </td>
-   <td><strong>X</strong>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
    <td>
    </td>
   </tr>
@@ -855,9 +747,11 @@
    </td>
    <td>
    </td>
-   <td>
+   <td><strong>X</strong>
    </td>
-   <td>
+   <td><strong>X</strong>
+   </td>
+   <td><strong>X</strong>
    </td>
    <td>
    </td>
@@ -893,7 +787,9 @@
    </td>
    <td>
    </td>
-   <td>
+   <td><strong>X</strong>
+   </td>
+   <td><strong>X</strong>
    </td>
    <td><strong>X</strong>
    </td>
@@ -907,7 +803,7 @@
    </td>
    <td>
    </td>
-   <td><strong>X</strong>
+   <td>
    </td>
    <td>
    </td>
@@ -953,11 +849,13 @@
    </td>
    <td>
    </td>
+   <td><strong>X</strong>
+   </td>
    <td>
    </td>
-   <td><strong>X</strong>
+   <td>
    </td>
-   <td><strong>X</strong>
+   <td>
    </td>
    <td>
    </td>
@@ -985,7 +883,7 @@
    </td>
    <td>
    </td>
-   <td><strong>X</strong>
+   <td>
    </td>
    <td><strong>X</strong>
    </td>
@@ -1005,9 +903,11 @@
    </td>
    <td><strong>X</strong>
    </td>
-   <td><strong>X</strong>
+   <td>
    </td>
-   <td><strong>X</strong>
+   <td>
+   </td>
+   <td>
    </td>
    <td>
    </td>
@@ -1025,7 +925,13 @@
   <tr>
    <td>KLI9
    </td>
+   <td><strong>X</strong>
+   </td>
+   <td><strong>X</strong>
+   </td>
    <td>
+   </td>
+   <td><strong>X</strong>
    </td>
    <td><strong>X</strong>
    </td>
@@ -1041,17 +947,13 @@
    </td>
    <td>
    </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
+   <td><strong>X</strong>
    </td>
    <td><strong>X</strong>
    </td>
-   <td>
+   <td><strong>X</strong>
+   </td>
+   <td><strong>X</strong>
    </td>
    <td>
    </td>
@@ -1113,16 +1015,12 @@
    </td>
    <td>
    </td>
+   <td>
+   </td>
   </tr>
   <tr>
    <td>KLI11
    </td>
-   <td><strong>X</strong>
-   </td>
-   <td><strong>X</strong>
-   </td>
-   <td>
-   </td>
    <td>
    </td>
    <td><strong>X</strong>
@@ -1139,11 +1037,19 @@
    </td>
    <td>
    </td>
-   <td><strong>X</strong>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>
    </td>
    <td><strong>X</strong>
    </td>
-   <td><strong>X</strong>
+   <td>
+   </td>
+   <td>
    </td>
    <td>
    </td>
@@ -1205,6 +1111,8 @@
    </td>
    <td>
    </td>
+   <td>
+   </td>
   </tr>
   <tr>
    <td>KLI13
@@ -1251,6 +1159,7 @@
    </td>
    <td>
    </td>
+   <td>
+   </td>
   </tr>
 </table>
-
