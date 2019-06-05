@@ -38,6 +38,8 @@
 
 ## Rutiner
 
+[Skapa Slackapplikation](https://github.com/cccarle/nocKnoc/wiki/Skapa-Slackapplikation)
+
 [Dagliga uppstartsrutiner](https://github.com/cccarle/nocKnoc/wiki/Dagliga-uppstartsrutiner)
 
 [Flutter Installation](https://github.com/cccarle/nocKnoc/wiki/Flutter-Installation)
