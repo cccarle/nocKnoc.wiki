@@ -6,6 +6,8 @@
 
 [Risklista](https://github.com/cccarle/nocKnoc/wiki/Risklista)
 
+[Acceptanstest](https://github.com/cccarle/nocKnoc/wiki/Acceptanstest)
+
 ## Test
 
 [Teststrategi](https://github.com/cccarle/nocKnoc/wiki/Test-Strategi)
