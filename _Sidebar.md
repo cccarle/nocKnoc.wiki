@@ -23,5 +23,6 @@
 * [Hårdvara](https://github.com/cccarle/nocKnoc/wiki/H%C3%A5rdvara)
 
 ## Rutiner
+* [Skapa Slackapplikation](https://github.com/cccarle/nocKnoc/wiki/Skapa-Slackapplikation)
 * [Dagliga uppstartsrutiner](https://github.com/cccarle/nocKnoc/wiki/Dagliga-uppstartsrutiner)
 * [Flutter Installation](https://github.com/cccarle/nocKnoc/wiki/Flutter-Installation)
