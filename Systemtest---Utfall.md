@@ -1682,6 +1682,16 @@ Meridium workspace.
    <td colspan="4" >Kommentar: växelnumret visas vid fel vid hämtning av användare, ej implementerat att visa fel vid post
    </td>
   </tr>
+<td colspan="1" >Godkända tester: 
+   </td>
+ <td colspan="1" >Total: 9/23 
+   </td>
+<td colspan="1" >API: 2/11 
+   </td>
+   </td>
+<td colspan="1" >Klient: 7/12 
+   </td>
+  </tr>
 </table>
 
 
@@ -2022,6 +2032,16 @@ Meridium workspace.
   </tr>
   <tr>
    <td colspan="4" >Kommentar: växelnumret visas vid fel vid hämtning av användare, ej implementerat att visa fel vid post
+   </td>
+  </tr>
+<td colspan="1" >Godkända tester: 
+   </td>
+ <td colspan="1" >Total: 20/23 
+   </td>
+<td colspan="1" >API: 10/11 
+   </td>
+   </td>
+<td colspan="1" >Klient: 10/12 
    </td>
   </tr>
 </table>
