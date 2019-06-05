@@ -11,6 +11,7 @@
 * [Systemtest Utfall](https://github.com/cccarle/nocKnoc/wiki/Systemtest---Utfall)
 * [Testfall API](https://github.com/cccarle/nocKnoc/wiki/Testfall-API)
 * [Testfall Klient](https://github.com/cccarle/nocKnoc/wiki/Testfall-Klient)
+* [Traceability matrix](https://github.com/cccarle/nocKnoc/wiki/Test-traceability-matrix)
 
 ## Krav & Uppdrag
 * [Baskrav](https://github.com/cccarle/nocKnoc/wiki/Vision#baskrav)
