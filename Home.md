@@ -8,6 +8,8 @@
 
 [Acceptanstest](https://github.com/cccarle/nocKnoc/wiki/Acceptanstest)
 
+[Slutrapport](https://github.com/cccarle/nocKnoc/blob/master/resources/Slutrapport___nocKnoc.pdf)
+
 ## Test
 
 [Teststrategi](https://github.com/cccarle/nocKnoc/wiki/Test-Strategi)
