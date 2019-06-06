@@ -4,7 +4,7 @@
 * [Projektplan](https://github.com/cccarle/nocKnoc/wiki/Project-Plan)
 * [Risklista](https://github.com/cccarle/nocKnoc/wiki/Risklista)
 * [Acceptanstest](https://github.com/cccarle/nocKnoc/wiki/Acceptanstest)
-
+* [Slutrapport](https://github.com/cccarle/nocKnoc/blob/master/resources/Slutrapport___nocKnoc.pdf)
 ## Test
 * [Teststrategi](https://github.com/cccarle/nocKnoc/wiki/Test-Strategi)
 * [Systemtest Mall](https://github.com/cccarle/nocKnoc/wiki/Systemtest---Mall)
