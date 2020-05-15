@@ -70,7 +70,7 @@ Indata: Mata in “Karl Erelöf” i sökfältet.
 
 Utdata: 
 
-[https://github.com/cccarle/nocKnoc/blob/master/UI/Search%20%E2%80%93%202.png](https://github.com/cccarle/nocKnoc/blob/master/UI/Search%20%E2%80%93%202.png)
+[https://github.com/cccarle/nocKnoc/blob/master/UI/Search2.png](https://github.com/cccarle/nocKnoc/blob/master/UI/Search2.png)
 
 Genomförande:
 
@@ -96,7 +96,7 @@ Förkrav
 
 Indata:
 
-Utdata: [https://github.com/cccarle/nocKnoc/blob/master/UI/Search%20%E2%80%93%203.png](https://github.com/cccarle/nocKnoc/blob/master/UI/Search%20%E2%80%93%203.png)
+Utdata: [https://github.com/cccarle/nocKnoc/blob/master/UI/Search3.png](https://github.com/cccarle/nocKnoc/blob/master/UI/Search3.png)
 
 Genomförande:
 
